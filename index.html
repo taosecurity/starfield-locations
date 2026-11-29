@@ -7,61 +7,112 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Every place in Starfield and its add-ons you can reach with the coc console command, with readable names, planets and systems.">
 <style>
-/* Same tokens and layout as the Starfield Record Types and Console Commands pages. */
+/* House style kit (SiteStyle, 2026-11-29): the menu, panels, What's new and footer; then this page's own rules. */
 :root {
-  --bg: #f6f7f9; --surface: #ffffff; --panel2: #f0f2f5; --fg: #1c2230; --muted: #5d6678; --line: #dde1e8;
-  --accent: #3b5bdb; --accent-soft: #e6ebfb; --mark: #fff1a8; --warn: #8a5a00; --warn-soft: #fff4d6;
-  --side: #151a26; --side-text: #c9cfdb; --side-muted: #7f889b;
-  --body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
-  --tint-s: 70%; --tint-l: 95%; --tint-bd-s: 45%; --tint-bd-l: 85%; --tint-th-s: 55%; --tint-th-l: 90%; --tint-dot-l: 72%;
+  --bg: #f5f6f8; --surface: #ffffff; --panel2: #edf0f5; --fg: #1b2130; --muted: #5b6476; --line: #dce0e8; --accent: #2f56c9;
+  --side: #141925; --side-text: #c9cfdb; --side-muted: #7f889b; --side-hover: #232a3a;
+  --body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --mono: ui-monospace, Consolas, monospace;
+  --tint-s: 70%; --tint-l: 95%; --tint-bd-s: 45%; --tint-bd-l: 85%; --tint-th-s: 55%; --tint-th-l: 90%;
 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
-  --bg: #10131a; --surface: #181c25; --panel2: #1f2430; --fg: #e3e7ef; --muted: #9aa3b5; --line: #2c3240;
-  --tint-s: 28%; --tint-l: 14%; --tint-bd-s: 25%; --tint-bd-l: 24%; --tint-th-s: 25%; --tint-th-l: 20%; --tint-dot-l: 62%;
-  --accent: #8ea6ff; --accent-soft: #232b45; --mark: #5a4b12; --warn: #f0c56a; --warn-soft: #3a2f12;
-  --side: #0b0e14; --side-text: #aab2c2; --side-muted: #6c7588; color-scheme: dark } }
+  --bg: #10131a; --surface: #181c25; --panel2: #232836; --fg: #e3e7ef; --muted: #9aa3b5; --line: #2c3240; --accent: #8ea6ff;
+  --side: #0b0e14; --side-text: #aab2c2; --side-muted: #6c7588; --side-hover: #1a1f2b;
+  --tint-s: 28%; --tint-l: 14%; --tint-bd-s: 25%; --tint-bd-l: 24%; --tint-th-s: 25%; --tint-th-l: 20%; color-scheme: dark } }
 :root[data-theme="dark"] {
-  --bg: #10131a; --surface: #181c25; --panel2: #1f2430; --fg: #e3e7ef; --muted: #9aa3b5; --line: #2c3240;
-  --tint-s: 28%; --tint-l: 14%; --tint-bd-s: 25%; --tint-bd-l: 24%; --tint-th-s: 25%; --tint-th-l: 20%; --tint-dot-l: 62%;
-  --accent: #8ea6ff; --accent-soft: #232b45; --mark: #5a4b12; --warn: #f0c56a; --warn-soft: #3a2f12;
-  --side: #0b0e14; --side-text: #aab2c2; --side-muted: #6c7588; color-scheme: dark }
+  --bg: #10131a; --surface: #181c25; --panel2: #232836; --fg: #e3e7ef; --muted: #9aa3b5; --line: #2c3240; --accent: #8ea6ff;
+  --side: #0b0e14; --side-text: #aab2c2; --side-muted: #6c7588; --side-hover: #1a1f2b;
+  --tint-s: 28%; --tint-l: 14%; --tint-bd-s: 25%; --tint-bd-l: 24%; --tint-th-s: 25%; --tint-th-l: 20%; color-scheme: dark }
 * { box-sizing: border-box; }
 html { background: var(--bg); }
-body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); }
-body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
-.layout { display: grid; grid-template-columns: 270px minmax(0, 1fr); min-height: 100vh; align-items: start; }
-.toc { position: sticky; top: 0; height: 100vh; overflow-y: auto; background: var(--side); color: var(--side-text); font-size: 14px;
-  padding-block: 18px; padding-left: max(8px, env(safe-area-inset-left, 0px)); padding-right: 8px; }
-.toc ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 1px; }
-.toc li.gap { margin-top: 10px; }
-.toc li.head { margin-top: 12px; padding: 2px 10px; font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--side-muted); }
-.toc a { display: flex; justify-content: space-between; gap: 8px; padding: 5px 10px; border-radius: 6px; color: var(--side-text); text-decoration: none; line-height: 1.3; }
-.toc a span { color: var(--side-muted); font: 12px var(--mono); font-variant-numeric: tabular-nums; }
-.toc a .lbl { display: flex; align-items: center; gap: 8px; color: inherit; font: inherit; }
-.toc a.edge { border-radius: 4px; box-shadow: inset 4px 0 0 hsl(var(--h) 30% 32%); }
-.toc a:hover { background: rgba(255,255,255,.07); color: #fff; }
-.toc a.active { background: rgba(255,255,255,.12); color: #fff; font-weight: 600; }
-.toc a.none { opacity: .45; }
-.toc a:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
-section.cat { background: hsl(var(--h) var(--tint-s) var(--tint-l)); border: 1px solid hsl(var(--h) var(--tint-bd-s) var(--tint-bd-l));
-  border-radius: 14px; padding: 16px; }
-section.cat th { background: hsl(var(--h) var(--tint-th-s) var(--tint-th-l)); }
-section.cat .frame { border-color: hsl(var(--h) var(--tint-bd-s) var(--tint-bd-l)); }
-section.popular { --h: 45; border-top: 5px solid hsl(45 85% 60%); }
-main { max-width: 100rem; display: grid; gap: 28px; min-width: 0;
-  padding-block: 28px 64px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.6 var(--body); }
+a { color: var(--accent); }
+[hidden] { display: none !important; }
 h1, h2, h3 { line-height: 1.2; text-wrap: balance; margin: 0; }
 h1 { font-size: 26px; font-weight: 650; }
-h2 { font-size: 20px; font-weight: 650; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
-h2 small { font: 13px var(--mono); color: var(--muted); font-weight: 400; }
+h2 { font-size: 21px; font-weight: 650; line-height: 1.3; }
 p { margin: 0; }
-header, section { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; min-width: 0; scroll-margin-top: 120px; }
-/* "header, section { display: grid }" beats the hidden attribute: without this, empty groups stay on screen while searching */
-[hidden] { display: none !important; }
-details.fold { min-width: 0; }
+li::marker { color: var(--muted); }
+.layout { display: grid; grid-template-columns: 240px minmax(0, 1fr); min-height: 100vh; align-items: start; }
+.toc { position: sticky; top: 0; height: 100vh; overflow-y: auto; background: var(--side); color: var(--side-text);
+  padding-block: 20px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: 12px; }
+.toc ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 1px; }
+.toc li.gap { margin-top: 10px; }
+.toc li.grp { margin: 14px 0 4px 10px; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+  color: var(--side-muted); line-height: 1.3; }
+.toc a { display: flex; justify-content: space-between; gap: 8px; padding: 6px 10px; border-radius: 4px; color: var(--side-text);
+  text-decoration: none; font-size: 14px; line-height: 1.3; }
+.toc a.sub { padding-left: 20px; }
+.toc a span { color: var(--side-muted); font: 12px var(--mono); }
+.toc a:hover, .toc a:focus-visible { background: var(--side-hover); color: #fff; }
+.toc a.active { background: rgba(255,255,255,.12); color: #fff; font-weight: 600; }
+.toc a.active:hover { background: rgba(255,255,255,.18); }
+.toc a.edge { box-shadow: inset 4px 0 0 hsl(var(--h) 30% 32%); }
+.toc a:focus-visible { outline: 2px solid #8ea6ff; outline-offset: 1px; }
+main { max-width: 100rem; display: grid; gap: 28px; min-width: 0;
+  padding-block: 28px 64px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header, section { display: grid; gap: 12px; min-width: 0; scroll-margin-top: 16px; }
+header p { color: var(--muted); }
 .eyebrow { font: 12.5px/1.3 var(--mono); color: var(--muted); letter-spacing: .02em; }
-.lede { font-size: 16px; color: var(--muted); max-width: 76rem; }
-.byline { font-size: 14px; color: var(--muted); }
+.lede { font-size: 16px; }
+.byline { font-size: 14px; }
+section.cat { background: hsl(var(--h) var(--tint-s) var(--tint-l)); border: 1px solid hsl(var(--h) var(--tint-bd-s) var(--tint-bd-l));
+  border-radius: 14px; padding: 16px 18px 18px; }
+section.cat > h2 { font-size: 21px; padding-bottom: 6px; border-bottom: 1px solid hsl(var(--h) var(--tint-bd-s) var(--tint-bd-l)); }
+section.cat ul { margin: 0; padding-left: 1.25em; display: grid; gap: 6px; }
+section.cat th, section.cat td { border-bottom-color: hsl(var(--h) var(--tint-bd-s) var(--tint-bd-l)); }
+section.cat thead th { background: hsl(var(--h) var(--tint-th-s) var(--tint-th-l)); }
+section.cat code, section.cat pre { background: hsl(var(--h) var(--tint-th-s) var(--tint-th-l)); }
+section.cat pre code { background: none; }
+.card { background: var(--surface); border: 1px solid var(--line); border-top: 5px solid hsl(var(--h) 60% 62%);
+  border-radius: 10px; padding: 14px 16px; display: grid; gap: 10px; align-content: start; }
+section.news { --h: 25; }
+footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1px solid var(--line); padding-top: 14px; display: grid; gap: 4px; }
+@media (max-width: 860px) {
+  .layout { display: block; }
+  .toc { position: static; height: auto; padding: 14px 16px; }
+  .toc ul { display: flex; flex-wrap: wrap; gap: 4px; }
+  .toc li.gap { margin-top: 0; }
+  .toc li.grp { flex-basis: 100%; margin: 6px 0 0 2px; }
+  .toc a.sub { padding-left: 10px; }
+  h1 { font-size: 28px; }
+  section.cat { padding: 14px 12px 16px; }
+}
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+/* page extras that sit outside the kit: the old tokens the pages still use */
+:root { --accent-soft: #e6ebfb; --mark: #fff1a8; --warn: #8a5a00; --warn-soft: #fff4d6; --tint-dot-l: 72%; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --accent-soft: #232b45; --mark: #5a4b12; --warn: #f0c56a; --warn-soft: #3a2f12; --tint-dot-l: 62%; } }
+:root[data-theme="dark"] { --accent-soft: #232b45; --mark: #5a4b12; --warn: #f0c56a; --warn-soft: #3a2f12; --tint-dot-l: 62%; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+header, section { scroll-margin-top: 120px; }
+h2 { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.lede { font-size: 16px; color: var(--muted); }
+.about { display: grid; gap: 10px; }
+.kinds { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 12px; }
+.toc a .lbl { display: flex; align-items: center; gap: 8px; color: inherit; font: inherit; }
+.toc a span { font-variant-numeric: tabular-nums; }
+.toc a.none { opacity: .45; }
+details.fold { min-width: 0; }
+.bar input[type=search] { flex: 1 1 18rem; min-width: 0; font: 15px var(--body); color: var(--fg); background: var(--surface);
+  border: 1px solid var(--line); border-radius: 8px; padding: 9px 12px; }
+/* folds inside a house panel: the heading gets the panel's underline */
+section.cat > details.fold > summary { display: flex; padding: 0 0 6px; margin-bottom: 12px; border-radius: 0;
+  border-bottom: 1px solid hsl(var(--h) var(--tint-bd-s) var(--tint-bd-l)); }
+section.cat > details.fold:not([open]) > summary { margin-bottom: 0; }
+section.cat .frame { border-color: hsl(var(--h) var(--tint-bd-s) var(--tint-bd-l)); }
+section.cat .kind code, section.cat .kind kbd { background: var(--panel2); }
+section.cat ul.big { padding: 0; gap: 4px; }
+header, section { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 860px) { .toc { max-height: 40vh; } }
+/* this page's own rules */
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.toc a .lbl { display: flex; align-items: center; gap: 8px; color: inherit; font: inherit; }
+.toc a.none { opacity: .45; }
+section.topic { background: hsl(var(--h) var(--tint-s) var(--tint-l)); border: 1px solid hsl(var(--h) var(--tint-bd-s) var(--tint-bd-l));
+  border-radius: 14px; padding: 16px; }
+section.topic th { background: hsl(var(--h) var(--tint-th-s) var(--tint-th-l)); }
+section.topic .frame { border-color: hsl(var(--h) var(--tint-bd-s) var(--tint-bd-l)); }
+section.popular { --h: 45; border-top: 5px solid hsl(45 85% 60%); }
+h2 small { font: 13px var(--mono); color: var(--muted); font-weight: 400; }
 .fold > summary { cursor: pointer; list-style: none; display: inline-flex; align-items: baseline; gap: 10px; margin-bottom: 12px;
   border-radius: 6px; padding: 2px 4px; }
 .fold > summary::-webkit-details-marker { display: none; }
@@ -70,7 +121,6 @@ details.fold { min-width: 0; }
 .fold:not([open]) > summary { margin-bottom: 0; }
 .fold > summary:focus-visible { outline: 2px solid var(--accent); }
 .ovhint { font-size: 12.5px; font-weight: 400; color: var(--muted); }
-.kinds { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 12px; max-width: 76rem; }
 .kind { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; display: grid; gap: 8px; align-content: start; }
 .kind[style*="--h"] { border-top: 5px solid hsl(var(--h) 65% var(--tint-dot-l)); }
 .kind h3 { font-size: 15px; font-weight: 650; }
@@ -78,14 +128,11 @@ details.fold { min-width: 0; }
 .kind ul { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; }
 .kind strong { color: var(--fg); }
 code, kbd { font: 13px var(--mono); background: var(--panel2); padding: 1px 4px; border-radius: 4px; }
-a { color: var(--accent); }
 .bar { --h: 202; position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5;
   background: hsl(var(--h) var(--tint-s) var(--tint-l)); border: 1px solid hsl(var(--h) var(--tint-bd-s) var(--tint-bd-l));
   border-top: 5px solid hsl(var(--h) 65% var(--tint-dot-l)); border-radius: 12px; padding: 12px 14px;
   box-shadow: 0 6px 16px -10px rgba(0,0,0,.45); display: grid; gap: 10px; }
 .bar .row1 { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
-.bar input[type=search] { flex: 1 1 18rem; min-width: 0; font: 15px var(--body); color: var(--fg); background: var(--surface);
-  border: 1px solid var(--line); border-radius: 8px; padding: 9px 12px; }
 .bar input[type=search]:focus { outline: 2px solid var(--accent); outline-offset: 0; border-color: transparent; }
 /* search box + Clear button stay on one line, the button right of the box */
 .bar .qwrap { flex: 1 1 18rem; min-width: 0; display: flex; gap: 8px; align-items: stretch; }
@@ -101,7 +148,12 @@ a { color: var(--accent); }
 .count { font: 13px var(--mono); color: var(--muted); font-variant-numeric: tabular-nums; }
 .frame { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
 table { border-collapse: collapse; width: 100%; min-width: 900px; table-layout: fixed; font-size: 14px; }
-col.c-name { width: 22%; } col.c-where { width: 17%; } col.c-planet { width: 11%; } col.c-kind { width: 11%; } col.c-coc { width: 24%; } col.c-src { width: 15%; }
+col.c-name { width: 22%; }
+col.c-where { width: 17%; }
+col.c-planet { width: 11%; }
+col.c-kind { width: 11%; }
+col.c-coc { width: 24%; }
+col.c-src { width: 15%; }
 th, td { text-align: left; vertical-align: top; padding: 7px 12px; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
 th { font-weight: 600; font-size: 13px; background: var(--panel2); }
 tr:last-child td { border-bottom: 0; }
@@ -126,28 +178,18 @@ details.more div { font: 12px var(--mono); display: flex; flex-wrap: wrap; gap: 
 .warnline { display: block; margin-top: 4px; font-size: 12.5px; color: var(--warn); background: var(--warn-soft); border-radius: 6px; padding: 2px 8px; }
 .near { display: block; font-weight: 400; font-size: 12.5px; color: var(--muted); }
 mark { background: var(--mark); color: inherit; border-radius: 2px; }
-.about { display: grid; gap: 10px; max-width: 76rem; }
 .about ul { margin: 0; padding-left: 1.3em; display: grid; gap: 6px; }
 table.files { min-width: 560px; }
-footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; display: grid; gap: 4px; }
-@media (max-width: 860px) {
-  .layout { display: block; }
-  .toc { position: static; height: auto; max-height: 40vh; padding: 10px 16px; }
-  .toc ul { display: flex; flex-wrap: wrap; gap: 2px; }
-  .toc li.gap, .toc li.head { margin-top: 0; }
-  .toc li.head { width: 100%; }
-}
-@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 </style>
 </head>
 <body>
 <div class="layout">
-<nav class="toc" aria-label="Sections"><ul>
+<nav class="toc" aria-label="Sections" data-spy-line="140"><ul>
   <li><a href="#top">Top</a></li>
-  <li><a href="#news">What's new</a></li>
-  <li><a href="#basics">Basics</a></li>
+  <li><a class="edge" style="--h: 25" href="#news">What's new</a></li>
+  <li><a class="edge" style="--h: 215" href="#basics">Basics</a></li>
   <li class="gap"><a class="edge" style="--h: 45" href="#popular"><b class="lbl">Popular places</b> <span>27</span></a></li>
-  <li class="head">Star systems</li>
+  <li class="grp">Star systems</li>
   <li class="gap"><a class="edge" style="--h: 182" href="#s-algorab"><b class="lbl">Algorab</b> <span>3</span></a></li>
   <li><a class="edge" style="--h: 320" href="#s-alpha-andraste"><b class="lbl">Alpha Andraste</b> <span>2</span></a></li>
   <li><a class="edge" style="--h: 98" href="#s-alpha-centauri"><b class="lbl">Alpha Centauri</b> <span>66</span></a></li>
@@ -210,12 +252,12 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
   <li class="gap"><a class="edge" style="--h: 230" href="#space-only"><b class="lbl">Space only</b> <span>34</span></a></li>
   <li><a class="edge" style="--h: 15" href="#s-no-fixed-planet"><b class="lbl">No fixed planet</b> <span>572</span></a></li>
   <li class="gap"><a class="edge" style="--h: 0" href="#other"><b class="lbl">Other cells</b> <span></span></a></li>
-  <li><a href="#files">Files covered</a></li>
-  <li><a href="#about">About this list</a></li>
+  <li><a class="edge" style="--h: 150" href="#files">Files covered</a></li>
+  <li><a class="edge" style="--h: 100" href="#about">About this list</a></li>
 </ul></nav>
 <main>
 <header id="top">
-  <p class="eyebrow">Starfield 1.16.244.0 &middot; base game, Free Lanes and 4 add-ons &middot; 1,118 places &middot; built 2026-11-21 22:03 UTC</p>
+  <p class="eyebrow">Starfield 1.16.244.0 &middot; base game, Free Lanes and 4 add-ons &middot; 1,118 places &middot; built 2026-11-29 16:46 UTC</p>
   <h1>Starfield Locations</h1>
   <p class="lede">This page lists every place in the official game files you can jump to with the console's <code>coc</code> command, with a readable name,
   the larger place it belongs to, and its planet and star system. Covers the base game (with the Free Lanes update), Shattered Space,
@@ -223,9 +265,10 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
   <p class="byline">By <a href="https://github.com/taosecurity" target="_blank" rel="noopener">Richard Bejtlich</a>, <a href="https://www.youtube.com/@RichardBejtlich" target="_blank" rel="noopener">Richard Presents Starfield Essentials</a> on YouTube</p>
   <p class="byline">More Starfield tools and references are on the <a href="https://taosecurity.github.io/">Richard Presents Development Hub</a>.</p>
 </header>
-<section id="news" class="about">
+<section id="news" class="cat news" style="--h: 25">
   <h2>What's new</h2>
   <ul>
+    <li><strong>2026-11-29.</strong> The page now has the same look as the other Richard Presents pages: the same menu, What's new panel, section panels and footer. The place count now uses commas.</li>
     <li><strong>2026-11-09.</strong> A Clear button next to the search box empties it in one click, and groups with no matches are hidden while you search.</li>
     <li><strong>2026-11-07.</strong> Place names with accented letters and curly apostrophes now show correctly.</li>
     <li><strong>2026-11-07.</strong> Each system's places are grouped by planet, then by the larger place they belong to, then by name.</li>
@@ -246,7 +289,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
   </div>
 </div>
 <p class="lede" id="nomatch" hidden>No places match. Try a shorter word, turn an add-on back on, or clear the search.</p>
-<section id="basics" aria-label="Basics">
+<section id="basics" class="cat" style="--h: 215" aria-label="Basics">
   <details class="fold" data-key="sfloc-basics" data-what="the six Basics boxes" open>
   <summary><h2>Basics</h2> <span class="ovhint">click to hide</span></summary>
   <div class="kinds">
@@ -291,7 +334,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
   </div>
   </details>
 </section>
-<section id="popular" class="cat popular">
+<section id="popular" class="topic popular">
   <h2>Popular places <small></small></h2>
   <p class="lede">These are hand-picked: the cities, stations and homes people jump to most, A to Z, with the add-on places together at the bottom. Each one also appears under its star system below.</p>
   <div class="frame"><table>
@@ -328,7 +371,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-algorab" class="cat" style="--h: 182">
+<section id="s-algorab" class="topic" style="--h: 182">
   <h2>Algorab <small></small></h2>
   <p class="lede">These are the places in this system.</p>
   <div class="frame"><table>
@@ -341,7 +384,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-alpha-andraste" class="cat" style="--h: 320">
+<section id="s-alpha-andraste" class="topic" style="--h: 320">
   <h2>Alpha Andraste <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Alpha Andraste III.</p>
   <div class="frame"><table>
@@ -353,7 +396,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-alpha-centauri" class="cat" style="--h: 98">
+<section id="s-alpha-centauri" class="topic" style="--h: 98">
   <h2>Alpha Centauri <small></small></h2>
   <p class="lede">This system has places on 4 planets or moons: Gagarin, Grissom, Jemison, Voss.</p>
   <div class="frame"><table>
@@ -429,7 +472,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-andromas" class="cat" style="--h: 235">
+<section id="s-andromas" class="topic" style="--h: 235">
   <h2>Andromas <small></small></h2>
   <p class="lede">This system has places on 3 planets or moons: Andromas II, Andromas III, Andromas IV-a.</p>
   <div class="frame"><table>
@@ -445,7 +488,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-aranae" class="cat" style="--h: 12">
+<section id="s-aranae" class="topic" style="--h: 12">
   <h2>Aranae <small></small></h2>
   <p class="lede">This system has places on 2 planets or moons: Aranae II-a, Aranae IV.</p>
   <div class="frame"><table>
@@ -457,7 +500,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-arcturus" class="cat" style="--h: 150">
+<section id="s-arcturus" class="topic" style="--h: 150">
   <h2>Arcturus <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Arcturus II.</p>
   <div class="frame"><table>
@@ -472,7 +515,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-bannoc" class="cat" style="--h: 288">
+<section id="s-bannoc" class="topic" style="--h: 288">
   <h2>Bannoc <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Bannoc IV.</p>
   <div class="frame"><table>
@@ -485,7 +528,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-bardeen" class="cat" style="--h: 65">
+<section id="s-bardeen" class="topic" style="--h: 65">
   <h2>Bardeen <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Bardeen I.</p>
   <div class="frame"><table>
@@ -496,7 +539,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-bel" class="cat" style="--h: 202">
+<section id="s-bel" class="topic" style="--h: 202">
   <h2>Bel <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Bel V.</p>
   <div class="frame"><table>
@@ -507,7 +550,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-bessel" class="cat" style="--h: 340">
+<section id="s-bessel" class="topic" style="--h: 340">
   <h2>Bessel <small></small></h2>
   <p class="lede">This system has places on 3 planets or moons: Bessel II, Bessel III, Bessel III-a.</p>
   <div class="frame"><table>
@@ -523,7 +566,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-bohr" class="cat" style="--h: 118">
+<section id="s-bohr" class="topic" style="--h: 118">
   <h2>Bohr <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Bohr I-a.</p>
   <div class="frame"><table>
@@ -537,7 +580,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-bolivar" class="cat" style="--h: 255">
+<section id="s-bolivar" class="topic" style="--h: 255">
   <h2>Bolivar <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Bolivar I.</p>
   <div class="frame"><table>
@@ -548,7 +591,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-carinae" class="cat" style="--h: 32">
+<section id="s-carinae" class="topic" style="--h: 32">
   <h2>Carinae <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Carinae III-a.</p>
   <div class="frame"><table>
@@ -560,7 +603,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-charybdis" class="cat" style="--h: 170">
+<section id="s-charybdis" class="topic" style="--h: 170">
   <h2>Charybdis <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Charybdis III.</p>
   <div class="frame"><table>
@@ -575,7 +618,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-cheyenne" class="cat" style="--h: 308">
+<section id="s-cheyenne" class="topic" style="--h: 308">
   <h2>Cheyenne <small></small></h2>
   <p class="lede">This system has places on 4 planets or moons: Akila, Bindi, Montara, Montara Luna.</p>
   <div class="frame"><table>
@@ -650,7 +693,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-denebola" class="cat" style="--h: 85">
+<section id="s-denebola" class="topic" style="--h: 85">
   <h2>Denebola <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Denebola I-b.</p>
   <div class="frame"><table>
@@ -662,7 +705,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-eridani" class="cat" style="--h: 222">
+<section id="s-eridani" class="topic" style="--h: 222">
   <h2>Eridani <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Eridani III.</p>
   <div class="frame"><table>
@@ -676,7 +719,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-eta-cassiopeia" class="cat" style="--h: 0">
+<section id="s-eta-cassiopeia" class="topic" style="--h: 0">
   <h2>Eta Cassiopeia <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Cassiopeia I.</p>
   <div class="frame"><table>
@@ -690,7 +733,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-freya" class="cat" style="--h: 138">
+<section id="s-freya" class="topic" style="--h: 138">
   <h2>Freya <small></small></h2>
   <p class="lede">This system has places on 2 planets or moons: Freya II, Freya III.</p>
   <div class="frame"><table>
@@ -705,7 +748,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-groombridge" class="cat" style="--h: 275">
+<section id="s-groombridge" class="topic" style="--h: 275">
   <h2>Groombridge <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Groombridge II.</p>
   <div class="frame"><table>
@@ -716,7 +759,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-heinlein" class="cat" style="--h: 52">
+<section id="s-heinlein" class="topic" style="--h: 52">
   <h2>Heinlein <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Heinlein I.</p>
   <div class="frame"><table>
@@ -727,7 +770,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-hyla" class="cat" style="--h: 190">
+<section id="s-hyla" class="topic" style="--h: 190">
   <h2>Hyla <small></small></h2>
   <p class="lede">This system has places on 2 planets or moons: Hyla I-a, Hyla II.</p>
   <div class="frame"><table>
@@ -739,7 +782,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-indum" class="cat" style="--h: 328">
+<section id="s-indum" class="topic" style="--h: 328">
   <h2>Indum <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Indum II.</p>
   <div class="frame"><table>
@@ -750,7 +793,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-ixyll" class="cat" style="--h: 105">
+<section id="s-ixyll" class="topic" style="--h: 105">
   <h2>Ixyll <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Ixyll II.</p>
   <div class="frame"><table>
@@ -762,7 +805,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-jaffa" class="cat" style="--h: 242">
+<section id="s-jaffa" class="topic" style="--h: 242">
   <h2>Jaffa <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Jaffa IV.</p>
   <div class="frame"><table>
@@ -773,7 +816,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-kang" class="cat" style="--h: 20">
+<section id="s-kang" class="topic" style="--h: 20">
   <h2>Kang <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Kang III.</p>
   <div class="frame"><table>
@@ -785,7 +828,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-kapteyn-s-star" class="cat" style="--h: 158">
+<section id="s-kapteyn-s-star" class="topic" style="--h: 158">
   <h2>Kapteyn&#x27;s Star <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Kapteyn I.</p>
   <div class="frame"><table>
@@ -796,7 +839,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-kavnyk" class="cat" style="--h: 295">
+<section id="s-kavnyk" class="topic" style="--h: 295">
   <h2>Kavnyk <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Va&#x27;ruun&#x27;kai.</p>
   <div class="frame"><table>
@@ -880,7 +923,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-kryx" class="cat" style="--h: 72">
+<section id="s-kryx" class="topic" style="--h: 72">
   <h2>Kryx <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Suvorov.</p>
   <div class="frame"><table>
@@ -899,7 +942,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-luyten-s-star" class="cat" style="--h: 210">
+<section id="s-luyten-s-star" class="topic" style="--h: 210">
   <h2>Luyten&#x27;s Star <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Luyten&#x27;s Rock.</p>
   <div class="frame"><table>
@@ -915,7 +958,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-maal" class="cat" style="--h: 348">
+<section id="s-maal" class="topic" style="--h: 348">
   <h2>Maal <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Maal VII.</p>
   <div class="frame"><table>
@@ -927,7 +970,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-maheo" class="cat" style="--h: 125">
+<section id="s-maheo" class="topic" style="--h: 125">
   <h2>Maheo <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Maheo I.</p>
   <div class="frame"><table>
@@ -940,7 +983,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-masada" class="cat" style="--h: 262">
+<section id="s-masada" class="topic" style="--h: 262">
   <h2>Masada <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Masada III.</p>
   <div class="frame"><table>
@@ -955,7 +998,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-mcclure" class="cat" style="--h: 40">
+<section id="s-mcclure" class="topic" style="--h: 40">
   <h2>McClure <small></small></h2>
   <p class="lede">This system has places on 2 planets or moons: McClure II, McClure II-c.</p>
   <div class="frame"><table>
@@ -968,7 +1011,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-muphrid" class="cat" style="--h: 178">
+<section id="s-muphrid" class="topic" style="--h: 178">
   <h2>Muphrid <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Muphrid IV.</p>
   <div class="frame"><table>
@@ -983,7 +1026,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-narion" class="cat" style="--h: 315">
+<section id="s-narion" class="topic" style="--h: 315">
   <h2>Narion <small></small></h2>
   <p class="lede">This system has places on 6 planets or moons: Dalvik, Deepala, Kreet, Niira, Sumati, Vectera.</p>
   <div class="frame"><table>
@@ -1008,7 +1051,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-newton" class="cat" style="--h: 92">
+<section id="s-newton" class="topic" style="--h: 92">
   <h2>Newton <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Newton V.</p>
   <div class="frame"><table>
@@ -1019,7 +1062,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-nirah" class="cat" style="--h: 230">
+<section id="s-nirah" class="topic" style="--h: 230">
   <h2>Nirah <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Ka&#x27;zaal.</p>
   <div class="frame"><table>
@@ -1030,7 +1073,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-nirvana" class="cat" style="--h: 8">
+<section id="s-nirvana" class="topic" style="--h: 8">
   <h2>Nirvana <small></small></h2>
   <p class="lede">This system has places on 2 planets or moons: Nirvana I, Nirvana IV.</p>
   <div class="frame"><table>
@@ -1044,7 +1087,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-oborum-prime" class="cat" style="--h: 145">
+<section id="s-oborum-prime" class="topic" style="--h: 145">
   <h2>Oborum Prime <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Oborum III.</p>
   <div class="frame"><table>
@@ -1055,7 +1098,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-olympus" class="cat" style="--h: 282">
+<section id="s-olympus" class="topic" style="--h: 282">
   <h2>Olympus <small></small></h2>
   <p class="lede">This system has places on 2 planets or moons: Nesoi, Ourea.</p>
   <div class="frame"><table>
@@ -1071,7 +1114,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-ophion" class="cat" style="--h: 60">
+<section id="s-ophion" class="topic" style="--h: 60">
   <h2>Ophion <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Ophion I.</p>
   <div class="frame"><table>
@@ -1084,7 +1127,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-piazzi" class="cat" style="--h: 198">
+<section id="s-piazzi" class="topic" style="--h: 198">
   <h2>Piazzi <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Piazzi IV-c.</p>
   <div class="frame"><table>
@@ -1097,7 +1140,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-porrima" class="cat" style="--h: 335">
+<section id="s-porrima" class="topic" style="--h: 335">
   <h2>Porrima <small></small></h2>
   <p class="lede">This system has places on 2 planets or moons: Porrima II, Porrima III.</p>
   <div class="frame"><table>
@@ -1138,7 +1181,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-procyon-a" class="cat" style="--h: 112">
+<section id="s-procyon-a" class="topic" style="--h: 112">
   <h2>Procyon A <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Procyon V-b.</p>
   <div class="frame"><table>
@@ -1151,7 +1194,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-procyon-b" class="cat" style="--h: 250">
+<section id="s-procyon-b" class="topic" style="--h: 250">
   <h2>Procyon B <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Procyon-B I.</p>
   <div class="frame"><table>
@@ -1162,7 +1205,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-pyraas" class="cat" style="--h: 28">
+<section id="s-pyraas" class="topic" style="--h: 28">
   <h2>Pyraas <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Pyraas II.</p>
   <div class="frame"><table>
@@ -1177,7 +1220,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-sagan" class="cat" style="--h: 165">
+<section id="s-sagan" class="topic" style="--h: 165">
   <h2>Sagan <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Sagan I.</p>
   <div class="frame"><table>
@@ -1188,7 +1231,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-sakharov" class="cat" style="--h: 302">
+<section id="s-sakharov" class="topic" style="--h: 302">
   <h2>Sakharov <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Bonner.</p>
   <div class="frame"><table>
@@ -1200,7 +1243,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-schrodinger" class="cat" style="--h: 80">
+<section id="s-schrodinger" class="topic" style="--h: 80">
   <h2>Schrodinger <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Schrodinger III.</p>
   <div class="frame"><table>
@@ -1213,7 +1256,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-shoza" class="cat" style="--h: 218">
+<section id="s-shoza" class="topic" style="--h: 218">
   <h2>Shoza <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Shoza IV.</p>
   <div class="frame"><table>
@@ -1224,7 +1267,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-sol" class="cat" style="--h: 355">
+<section id="s-sol" class="topic" style="--h: 355">
   <h2>Sol <small></small></h2>
   <p class="lede">This system has places on 13 planets or moons: Deimos, Earth, Europa, Jupiter, Luna, Mars, Neptune, Phobos, Saturn, Titan, Triton, Umbriel, Venus.</p>
   <div class="frame"><table>
@@ -1301,7 +1344,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-syrma" class="cat" style="--h: 132">
+<section id="s-syrma" class="topic" style="--h: 132">
   <h2>Syrma <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Syrma VII-a.</p>
   <div class="frame"><table>
@@ -1312,7 +1355,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-tau-ceti" class="cat" style="--h: 270">
+<section id="s-tau-ceti" class="topic" style="--h: 270">
   <h2>Tau Ceti <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Tau Ceti II.</p>
   <div class="frame"><table>
@@ -1323,7 +1366,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-toliman" class="cat" style="--h: 48">
+<section id="s-toliman" class="topic" style="--h: 48">
   <h2>Toliman <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Toliman II.</p>
   <div class="frame"><table>
@@ -1336,7 +1379,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-valo" class="cat" style="--h: 185">
+<section id="s-valo" class="topic" style="--h: 185">
   <h2>Valo <small></small></h2>
   <p class="lede">This system has places on 3 planets or moons: Miatha, Polvo, Prax.</p>
   <div class="frame"><table>
@@ -1384,7 +1427,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-volii" class="cat" style="--h: 322">
+<section id="s-volii" class="topic" style="--h: 322">
   <h2>Volii <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Volii Alpha.</p>
   <div class="frame"><table>
@@ -1440,7 +1483,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-wolf" class="cat" style="--h: 100">
+<section id="s-wolf" class="topic" style="--h: 100">
   <h2>Wolf <small></small></h2>
   <p class="lede">This system has places on 2 planets or moons: Chthonia, Etherea.</p>
   <div class="frame"><table>
@@ -1453,7 +1496,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-zelazny" class="cat" style="--h: 238">
+<section id="s-zelazny" class="topic" style="--h: 238">
   <h2>Zelazny <small></small></h2>
   <p class="lede">This system has places on 1 planet or moon: Zelazny I.</p>
   <div class="frame"><table>
@@ -1464,7 +1507,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="space-only" class="cat" style="--h: 230">
+<section id="space-only" class="topic" style="--h: 230">
   <h2>Space only <small></small></h2>
   <p class="lede">On these 29 planets and moons, the only place to <code>coc</code> to is in space: their orbit, a station or a space encounter.
   Nothing on the ground has a cell of its own, so there is no surface to jump to. These rows also appear under their star system.</p>
@@ -1509,7 +1552,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="s-no-fixed-planet" class="cat" style="--h: 15">
+<section id="s-no-fixed-planet" class="topic" style="--h: 15">
   <h2>No fixed planet <small></small></h2>
   <p class="lede">These are places the game puts on a planet when you get there: caves, outposts, Starborn temples, space encounters and quest sites that move. coc takes you to the game&#x27;s own copy, which isn&#x27;t on any planet you&#x27;ve visited.</p>
   <div class="frame"><table>
@@ -2091,7 +2134,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="other" class="cat" style="--h: 0" data-unit="cells">
+<section id="other" class="topic" style="--h: 0" data-unit="cells">
   <details class="fold" data-key="sfloc-other" data-what="the Other cells list">
   <summary><h2>Other cells <small></small></h2> <span class="ovhint">click to show the Other cells list</span></summary>
   <p class="lede">These cells have an editor ID but aren't places to visit: 284 test or debug cell, 177 POI template, 161 ship template, 6 no name, 4 cut content. They're kept here so a search can still find them.
@@ -2736,7 +2779,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
   </table></div>
   </details>
 </section>
-<section id="files" class="about">
+<section id="files" class="cat" style="--h: 150">
   <h2>Files covered</h2>
   <div class="frame"><table class="files">
     <colgroup><col style="width: 24%"><col><col style="width: 12%"></colgroup>
@@ -2751,7 +2794,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     </tbody>
   </table></div>
 </section>
-<section id="about" class="about">
+<section id="about" class="cat" style="--h: 100">
   <h2>About this list</h2>
   <ul>
     <li>This list was read straight from the Steam game files for Starfield 1.16.244.0: the cells, locations, worldspaces and map markers in each plugin, with English names from the game's own string files. A place counts under the file that adds it. An add-on that only changes a base-game cell is noted under "also:".</li>
@@ -2763,7 +2806,8 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
 </section>
 <footer>
   <p><a href="https://github.com/taosecurity" target="_blank" rel="noopener">Richard Bejtlich</a> of Richard Presents Starfield Essentials made this page: <a href="https://www.youtube.com/@RichardBejtlich" target="_blank" rel="noopener">youtube.com/@RichardBejtlich</a>.</p>
-  <p>This is an unofficial list, not made or endorsed by Bethesda. Starfield is a trademark of ZeniMax Media.</p>
+  <p>This is an unofficial page, not made or endorsed by Bethesda. Starfield is a trademark of ZeniMax Media.</p>
+  <p>The source is at <a href="https://github.com/taosecurity/starfield-locations" target="_blank" rel="noopener">github.com/taosecurity/starfield-locations</a>.</p>
 </footer>
 </main>
 </div>
@@ -2821,7 +2865,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
       if (terms.length && others > 0 && !otherFold.open) { otherFold._auto = true; otherFold.open = true; }
       else if ((!terms.length || others === 0) && otherFold.open && otherFold._autoOpen) { otherFold._auto = true; otherFold.open = false; }
     }
-    document.querySelectorAll('section.cat').forEach(function (sec) {
+    document.querySelectorAll('section.topic').forEach(function (sec) {
       var all = sec.querySelectorAll('tr[data-hay]').length, n = sec.querySelectorAll('tr[data-hay]:not([hidden])').length;
       sec.hidden = n === 0;
       var unit = sec.dataset.unit || 'places';
@@ -2829,7 +2873,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
       var link = document.querySelector('.toc a[href="#' + sec.id + '"]');
       if (link) { link.querySelector('span').textContent = n; link.classList.toggle('none', n === 0); }
     });
-    document.getElementById('count').textContent = total + (total === 1 ? ' place' : ' places') +
+    document.getElementById('count').textContent = total.toLocaleString('en-US') + (total === 1 ? ' place' : ' places') +
       (terms.length && others ? ' + ' + others + (others === 1 ? ' other cell' : ' other cells') : '');
     document.getElementById('nomatch').hidden = total + others > 0;
   }
@@ -2850,18 +2894,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     function select() { var r = document.createRange(); r.selectNodeContents(code); var s = getSelection(); s.removeAllRanges(); s.addRange(r); done('Ctrl+C'); }
     try { navigator.clipboard.writeText(text).then(function () { done('Copied'); }, select); } catch (err) { select(); }
   });
-  if ('IntersectionObserver' in window) {
-    var links = {}; document.querySelectorAll('.toc a').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
-    var io = new IntersectionObserver(function (es) {
-      es.forEach(function (en) {
-        if (en.isIntersecting && links[en.target.id]) {
-          Object.keys(links).forEach(function (k) { links[k].classList.remove('active'); });
-          links[en.target.id].classList.add('active');
-        }
-      });
-    }, { rootMargin: '-120px 0px -70% 0px' });
-    document.querySelectorAll('main > header, main > section').forEach(function (s) { io.observe(s); });
-  }
+  // (the menu highlight is the house kit's script, below)
   document.querySelectorAll('details.fold').forEach(function (d) {
     var hint = d.querySelector('.ovhint');
     function setHint() { hint.textContent = d.open ? 'click to hide' : 'click to show ' + d.dataset.what; }
@@ -2878,6 +2911,108 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     if (link) link.addEventListener('click', function () { d.open = true; });
   });
   render();
+})();
+</script>
+<script>
+/* SiteStyle house kit: spy.js (2026-11-29)
+   Lights the menu link of the section in view. This is the Development Hub's script (StarfieldEssentialsHub\build.py,
+   SPY, hub 0e274e3, after five code-review rounds) made generic. Inline it in a <script> at the end of <body>;
+   it has no dependencies and changes nothing but the links' "active" class and aria-current.
+
+   Settings, as attributes on the menu element (all optional):
+     data-spy="a.sec"      which links inside the menu take part (default: every a[href^="#"]). The hub uses
+                           a.sec so the indented card links never light up.
+     data-spy-line="100"   how far from the top of the window, in px, a section's top must reach to count as
+                           "in view" (default 100). Keep it larger than the sections' scroll-margin-top, so a
+                           menu click always lights the section it jumped to.
+   The menu element is the first element with a data-spy attribute, or else the first .toc.
+
+   window.houseSpy.refresh() asks for a fresh check. The script already rechecks after scrolling, resizing,
+   an address-bar change, any change in the page's size (a search that hides rows or sections, a fold that
+   opens, a chart that draws) and any change to a section's hidden, class or style attribute, so a page
+   rarely needs it. */
+(function () {
+  'use strict';
+  // At the end of <body> it starts at once; anywhere earlier it waits for the page to be parsed.
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+  function start() {
+    var menu = document.querySelector('[data-spy]') || document.querySelector('.toc');
+    if (!menu) return;
+    var sel = menu.getAttribute('data-spy') || 'a[href^="#"]';
+    var line = parseFloat(menu.getAttribute('data-spy-line'));
+    if (!(line >= 0)) line = 100;
+    var found;
+    try { found = [].slice.call(menu.querySelectorAll(sel)); } catch (err) { return; }   // a bad selector turns it off, quietly
+
+    function byId(raw) {   // an id as written, or as the address bar percent-encodes it
+      var el = document.getElementById(raw);
+      if (!el) { try { el = document.getElementById(decodeURIComponent(raw)); } catch (err) { el = null; } }
+      return el;
+    }
+    var pairs = [], targets = [];   // pairs: each taking-part link and its section; targets: the sections, in page order
+    found.forEach(function (a) {
+      var href = a.getAttribute('href') || '';
+      if (href.charAt(0) !== '#' || href.length < 2) return;
+      var t = byId(href.slice(1));
+      if (!t) return;
+      pairs.push({ a: a, t: t });
+      if (targets.indexOf(t) < 0) targets.push(t);
+    });
+    if (!targets.length) return;
+    targets.sort(function (x, y) { return x.compareDocumentPosition(y) & 4 ? -1 : 1; });   // 4 = y follows x
+
+    // A section a search or filter has hidden (display: none, on itself or a parent) has no boxes; it is never lit.
+    function shown(t) { return t.getClientRects().length > 0; }
+
+    // The section the address bar points at (a menu click, Back/Forward or a shared link sets it), if it is on screen.
+    // The hash may name the section itself or anything inside it.
+    function hashSection(vis) {
+      var el = location.hash.length > 1 ? byId(location.hash.slice(1)) : null;
+      while (el && vis.indexOf(el) < 0) el = el.parentElement;
+      if (!el) return null;
+      var r = el.getBoundingClientRect();
+      return r.top < window.innerHeight && r.bottom > 0 ? el : null;
+    }
+
+    var current, queued = false;   // current starts undefined, so the first check always sets the links
+    function update() {
+      queued = false;
+      var vis = targets.filter(shown), cur = null;
+      if (vis.length) {
+        cur = vis[0];
+        for (var i = 0; i < vis.length; i++) { if (vis[i].getBoundingClientRect().top <= line) cur = vis[i]; }
+        // At the very bottom the sections near the end can't reach the line: light the one the reader jumped to if it
+        // is on screen, else the last one. Not when the whole page fits.
+        var h = document.documentElement.scrollHeight;
+        var bottom = h > window.innerHeight && Math.ceil(window.innerHeight + window.scrollY) >= h - 4;
+        if (bottom) {
+          // only a jump to a section after the one at the line counts; an old jump the reader scrolled past doesn't
+          var jumped = hashSection(vis);
+          cur = jumped && vis.indexOf(jumped) > vis.indexOf(cur) ? jumped : vis[vis.length - 1];
+        }
+      }
+      if (cur === current) return;
+      current = cur;
+      pairs.forEach(function (p) {
+        var on = p.t === cur;
+        p.a.classList.toggle('active', on);
+        if (on) p.a.setAttribute('aria-current', 'location'); else p.a.removeAttribute('aria-current');
+      });
+    }
+    function queue() { if (!queued) { queued = true; requestAnimationFrame(update); } }
+
+    window.addEventListener('hashchange', queue);
+    window.addEventListener('scroll', queue, { passive: true });
+    window.addEventListener('resize', queue);
+    window.addEventListener('load', queue);
+    if ('ResizeObserver' in window) new ResizeObserver(queue).observe(document.body);
+    if ('MutationObserver' in window) {
+      var mo = new MutationObserver(queue);
+      targets.forEach(function (t) { mo.observe(t, { attributes: true, attributeFilter: ['hidden', 'class', 'style'] }); });
+    }
+    window.houseSpy = { refresh: queue };
+    update();
+  }
 })();
 </script>
 </body>
