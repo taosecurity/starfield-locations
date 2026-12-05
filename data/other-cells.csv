@@ -1,0 +1,633 @@
+editor_id,name,reason,group,plugin,local_id
+AmbushSpot,Ambush Spot,POI template,Shattered Space,ShatteredSpace.esm,0x041005
+DefaultLandingOverlayCenter,Landing Area,POI template,Base game,Starfield.esm,0x2A5AE5
+DR027Ext01,Deserted Research Outpost,POI template,Base game,Starfield.esm,0x1E80A0
+DR027Ext02,Deserted Research Outpost,POI template,Base game,Starfield.esm,0x1E8094
+DR027Ext03,Deserted Research Outpost,POI template,Base game,Starfield.esm,0x1E8099
+DR027Ext04,LandscapeCutWorldSpace,POI template,Base game,Starfield.esm,0x1E8098
+DR035Ext01,DR035 Outpost Location,POI template,Base game,Starfield.esm,0x21ED4E
+Dunes04Start,Dunes 04 Start,POI template,Shattered Space,ShatteredSpace.esm,0x07C059
+Dunes05Start,Dunes 05 Start,POI template,Shattered Space,ShatteredSpace.esm,0x0411F1
+Lakes01Start,Lakes 01 Start,POI template,Shattered Space,ShatteredSpace.esm,0x052B3B
+LandingOverlay01Center,Landing Area,POI template,Base game,Starfield.esm,0x093DC5
+LandingOverlay02Center,Landing Area,POI template,Base game,Starfield.esm,0x093DC3
+LandingOverlay03Center,Landing Area,POI template,Base game,Starfield.esm,0x093DBA
+LandingOverlay04Center,Landing Area,POI template,Base game,Starfield.esm,0x093DAB
+LandingOverlay05Center,Landing Area,POI template,Base game,Starfield.esm,0x093D95
+LC028DrillExitExt,Deep Mines Employee Exit,POI template,Base game,Starfield.esm,0x263A26
+LC028FreightElevatorExitExt01,Red Devils Headquarters,POI template,Base game,Starfield.esm,0x26F49B
+LC071Ext01,Research Outpost: U3-09,POI template,Base game,Starfield.esm,0x1FB246
+LC071Ext02,Research Outpost: U3-09,POI template,Base game,Starfield.esm,0x1FB24A
+LC071Ext03,Research Outpost: U3-09,POI template,Base game,Starfield.esm,0x1FB249
+LC071Ext04,Research Outpost: U3-09,POI template,Base game,Starfield.esm,0x1FB24E
+LC071Ext05,Research Outpost: U3-09,POI template,Base game,Starfield.esm,0x1FB252
+LC071Ext06,Research Outpost: U3-09,POI template,Base game,Starfield.esm,0x1FB251
+LC071Ext07,Research Outpost: U3-09,POI template,Base game,Starfield.esm,0x1FB24D
+LC071Ext08,Research Outpost: U3-09,POI template,Base game,Starfield.esm,0x1FB250
+LC071Ext09,Research Outpost: U3-09,POI template,Base game,Starfield.esm,0x1FB24F
+LC071OutpostU309,Research Station U3-09,POI template,Base game,Starfield.esm,0x1FB254
+LC131Ext01,Missing Cargo Ship,POI template,Base game,Starfield.esm,0x1FC7C6
+LC131Ext02,Freighter Site,POI template,Base game,Starfield.esm,0x1FC7C5
+LC131Ext03,Freighter Site,POI template,Base game,Starfield.esm,0x1FC7C2
+LC131Ext04,Freighter Site,POI template,Base game,Starfield.esm,0x1FC7C3
+LC133Ext,Fortuna,POI template,Base game,Starfield.esm,0x184DD5
+LC133Ext02,Fortuna,POI template,Base game,Starfield.esm,0x184DD1
+LC133Ext03,Fortuna,POI template,Base game,Starfield.esm,0x184DD4
+LC133Ext04,Fortuna,POI template,Base game,Starfield.esm,0x184DD3
+LC133Ext05,Fortuna,POI template,Base game,Starfield.esm,0x184DD2
+LC133Ext06,Marco Graziani's Starship,POI template,Base game,Starfield.esm,0x184DD0
+LC133MarcoStarshipInterior,Marco Graziani's Starship,POI template,Base game,Starfield.esm,0x1F803F
+LC134Ext01,Pilgrim's Rest,POI template,Base game,Starfield.esm,0x246B2D
+LC134Ext02,Pilgrim's Rest,POI template,Base game,Starfield.esm,0x246B2C
+LC139Ext01,Meteorite Testing Outpost,POI template,Base game,Starfield.esm,0x2888CA
+LC154Ext01,Cairo Landmark,POI template,Base game,Starfield.esm,0x188E98
+LC159Ext01,Apollo Landing Site,POI template,Base game,Starfield.esm,0x06D979
+LC172Ext01,Opportunity Rover,POI template,Base game,Starfield.esm,0x09B510
+Mesas01Start,Mesas 01 Start,POI template,Shattered Space,ShatteredSpace.esm,0x04C26B
+Mesas02Start,Mesas 02 Start,POI template,Shattered Space,ShatteredSpace.esm,0x04D86D
+OEDB002Ext01,Fracking Station,POI template,Base game,Starfield.esm,0x145BE3
+OEDB002Ext02,Fracking Station,POI template,Base game,Starfield.esm,0x074C5C
+OEDB002Ext03,Fracking Station,POI template,Base game,Starfield.esm,0x074C5D
+OEDB002Ext04,Fracking Station,POI template,Base game,Starfield.esm,0x074C65
+OEDB002Ext05,Fracking Station,POI template,Base game,Starfield.esm,0x074C5E
+OEDB002Ext06,Fracking Station,POI template,Base game,Starfield.esm,0x145BE0
+OEDB002Ext07,Fracking Station,POI template,Base game,Starfield.esm,0x145BE2
+OEDB002Ext08,Fracking Station,POI template,Base game,Starfield.esm,0x145BE5
+OEDB002Ext09,Fracking Station,POI template,Base game,Starfield.esm,0x145BE7
+OEDB502Ext01,Industrial Rig,POI template,Base game,Starfield.esm,0x07DEAD
+OEDB503Habs,Civilian Outpost,POI template,Base game,Starfield.esm,0x07CA10
+OEDB505Colony1,Civilian Outpost,POI template,Base game,Starfield.esm,0x06CAEC
+OEDB505Colony2,Colony,POI template,Base game,Starfield.esm,0x06CAEF
+OEDB505Colony3,Civilian Outpost,POI template,Base game,Starfield.esm,0x06CAF0
+OEDB505Colony4,Civilian Outpost,POI template,Base game,Starfield.esm,0x06CAED
+OEDB505Harvesters,Civilian Outpost,POI template,Base game,Starfield.esm,0x06CAF2
+OEDB505LandingPad1,Civilian Outpost,POI template,Base game,Starfield.esm,0x076157
+OEDB505LandingPad2,Civilian Outpost,POI template,Base game,Starfield.esm,0x076158
+OEDB505PowerPlant,Civilian Outpost,POI template,Base game,Starfield.esm,0x06CAF3
+OEDB505Ruins,Civilian Outpost,POI template,Base game,Starfield.esm,0x06CAF4
+OEDB506Market01,Market,POI template,Base game,Starfield.esm,0x0524BF
+OEDB506Market02,Civilian Outpost,POI template,Base game,Starfield.esm,0x0524BE
+oedb507Hab,Encampment,POI template,Base game,Starfield.esm,0x057746
+OEDB508Water01,Industrial Outpost,POI template,Base game,Starfield.esm,0x05138C
+OEDB508Water02,Industrial Outpost,POI template,Base game,Starfield.esm,0x05138D
+OEDB508Water03,Industrial Outpost,POI template,Base game,Starfield.esm,0x05138E
+OEDB508Water04,Industrial Outpost,POI template,Base game,Starfield.esm,0x051388
+OEDB508Water05,Abandoned Structure,POI template,Base game,Starfield.esm,0x051395
+OEDB508Water06,Industrial Outpost,POI template,Base game,Starfield.esm,0x051384
+OEDB508Water07,Industrial Outpost,POI template,Base game,Starfield.esm,0x051385
+OEDB509Convoy01,Supply Train,POI template,Base game,Starfield.esm,0x0503D8
+OEDB509Convoy02,Supply Train,POI template,Base game,Starfield.esm,0x0503D5
+OEDB509Convoy03,Supply Train,POI template,Base game,Starfield.esm,0x0503D3
+OEDB510Bunker,Hillside Bunker,POI template,Base game,Starfield.esm,0x047A33
+OEDB511Ext01,Industrial Outpost,POI template,Base game,Starfield.esm,0x045254
+OEDB511Ext02,Industrial Outpost,POI template,Base game,Starfield.esm,0x045250
+OEDB511Ext03,Pipe Maintenance,POI template,Base game,Starfield.esm,0x045251
+OEDB511Ext04,Industrial Outpost,POI template,Base game,Starfield.esm,0x04524F
+OEOB001Ext,Civilian Outpost,POI template,Base game,Starfield.esm,0x1029E0
+OEOB007Ext,Civilian Outpost,POI template,Base game,Starfield.esm,0x04B15A
+PCMOverlayAnimalDenSmallCanyon01Ext,Creature Den,POI template,Base game,Starfield.esm,0x2AAD60
+PCMShipLanding01Ext,,POI template,Base game,Starfield.esm,0x03147E
+PCMShipLanding02Ext,,POI template,Base game,Starfield.esm,0x03147D
+PCMShipLanding03Ext,,POI template,Base game,Starfield.esm,0x233E10
+PCMShipLanding04Ext,,POI template,Base game,Starfield.esm,0x233E87
+POIJP002Ext01,Research Station,POI template,Base game,Starfield.esm,0x2376DA
+POIJP003Ext01,Outpost,POI template,Base game,Starfield.esm,0x2376E0
+POIJP007Ext01,Outpost,POI template,Base game,Starfield.esm,0x234788
+POIJP009Ext01,Solar Station,POI template,Base game,Starfield.esm,0x22C2D9
+POIJP009Ext02,Solar Farm,POI template,Base game,Starfield.esm,0x22BB33
+POIJP010Ext01,LandscapeCutWorldSpace,POI template,Base game,Starfield.esm,0x1FC7C8
+POIJP011Ext01,LandscapeCutWorldSpace,POI template,Base game,Starfield.esm,0x1FC7D8
+POIJP011Ext02,Abandoned Construction Site,POI template,Base game,Starfield.esm,0x1FC7E1
+POIJP011Ext03,Abandoned Construction Site,POI template,Base game,Starfield.esm,0x1FC7E5
+POIJP011Ext04,Abandoned Construction Site,POI template,Base game,Starfield.esm,0x1FC7D7
+POIJP012Ext01,Decrepit Power Station,POI template,Base game,Starfield.esm,0x1F887B
+POIJP012Ext02,LandscapeCutWorldSpace,POI template,Base game,Starfield.esm,0x1F887A
+POIJP013Ext01,Scrap Heap,POI template,Base game,Starfield.esm,0x1FC7CF
+POIJP013Ext02,Scrap Heap,POI template,Base game,Starfield.esm,0x1F8879
+POIJP013Ext03,Scrap Heap,POI template,Base game,Starfield.esm,0x1FC7CE
+POIJP013Ext04,LandscapeCutWorldSpace,POI template,Base game,Starfield.esm,0x1FC7D0
+Pools02Start,Pools 02 Start,POI template,Shattered Space,ShatteredSpace.esm,0x054D6E
+PoolsStart,Pools Start,POI template,Shattered Space,ShatteredSpace.esm,0x04C281
+SFBGS001DazraOE15Ext,,POI template,Shattered Space,ShatteredSpace.esm,0x076411
+SFBGS001DazraOE16Ext,,POI template,Shattered Space,ShatteredSpace.esm,0x07E4D2
+SFBGS001DazraOE17Ext,,POI template,Shattered Space,ShatteredSpace.esm,0x034E03
+SFBGS001DazraOE18Ext,,POI template,Shattered Space,ShatteredSpace.esm,0x0A5047
+SFBGS001DazraOE19Ext,,POI template,Shattered Space,ShatteredSpace.esm,0x0A3BC3
+SFBGS001DazraOE20Ext,,POI template,Shattered Space,ShatteredSpace.esm,0x036B44
+SFBGS001DazraOE21Ext,Dazra OE,POI template,Shattered Space,ShatteredSpace.esm,0x05D10D
+SFBGS001LC53Ext,Hermit Groat Farm,POI template,Shattered Space,ShatteredSpace.esm,0x04C271
+SFBGS001LC53Ext02,Hermit Groat Farm,POI template,Shattered Space,ShatteredSpace.esm,0x11A138
+SFBGS001LC53Ext03,Hermit Groat Farm,POI template,Shattered Space,ShatteredSpace.esm,0x04C24C
+SFBGS001LC54Ext,Orm Filtration Facility,POI template,Shattered Space,ShatteredSpace.esm,0x04C276
+SFBGS001LC54Ext02,Orm Filtration Facility,POI template,Shattered Space,ShatteredSpace.esm,0x04C279
+SFBGS001LC54Ext03,Orm Filtration Facility,POI template,Shattered Space,ShatteredSpace.esm,0x04C27A
+SFBGS001LC54Ext05,,POI template,Shattered Space,ShatteredSpace.esm,0x04C280
+SFBGS001LC55Ext01,Lake Watchtower,POI template,Shattered Space,ShatteredSpace.esm,0x052B30
+SFBGS001LC57Ext01,Oasis Watch Tower,POI template,Shattered Space,ShatteredSpace.esm,0x0AAB07
+SFBGS001LC58Ext,Overlook Watchtower,POI template,Shattered Space,ShatteredSpace.esm,0x04100A
+SFBGS001LC58Ext03,Overlook Watchtower,POI template,Shattered Space,ShatteredSpace.esm,0x046D0E
+SFBGS001LC58Ext04,Overlook Watchtower,POI template,Shattered Space,ShatteredSpace.esm,0x046D0D
+SFBGS001LC59Ext01,Ridgeline Watchtower,POI template,Shattered Space,ShatteredSpace.esm,0x072BA2
+SFBGS001LC59Ext02,Ridgeline Watchtower,POI template,Shattered Space,ShatteredSpace.esm,0x072BA4
+SFBGS001LC59Ext03,Ridgeline Watchtower,POI template,Shattered Space,ShatteredSpace.esm,0x072BA5
+SFBGS001LC59Ext04,Ridgeline Watchtower,POI template,Shattered Space,ShatteredSpace.esm,0x072BA1
+SFBGS001LD54Ext04,Orm Filtration Facility,POI template,Shattered Space,ShatteredSpace.esm,0x04C278
+SFBGS001LD54Ext06,Orm Filtration Facility,POI template,Shattered Space,ShatteredSpace.esm,0x04C272
+SFBGS001POI01Ext,Sniper Nest,POI template,Shattered Space,ShatteredSpace.esm,0x078F1A
+SFBGS001POI01Ext02,Sniper Nest,POI template,Shattered Space,ShatteredSpace.esm,0x078F18
+SFBGS001POI02Ext,Target Range,POI template,Shattered Space,ShatteredSpace.esm,0x078F1B
+SFBGS001POI03Ext,Courier Center,POI template,Shattered Space,ShatteredSpace.esm,0x15568E
+SFBGS001POI04Ext,Lakeside Dock,POI template,Shattered Space,ShatteredSpace.esm,0x057487
+SFBGS001POI04Ext02,Lakeside Dock,POI template,Shattered Space,ShatteredSpace.esm,0x052B66
+SFBGS001POI05Ext,Improvised Shelter,POI template,Shattered Space,ShatteredSpace.esm,0x05BE8F
+SFBGS00DDR006Ext,Travel Stop,POI template,Free Lanes,SFBGS00D.esm,0x003A32
+SFBGS00DDR006Ext2,Travel Stop,POI template,Free Lanes,SFBGS00D.esm,0x003A36
+SFBGS00DDR006Ext3,Travel Stop,POI template,Free Lanes,SFBGS00D.esm,0x003A34
+SFBGS00DDR006Ext4,Travel Stop,POI template,Free Lanes,SFBGS00D.esm,0x003A33
+SFBGS00DDR015WorldExt,Antiquated Radio Observatory,POI template,Free Lanes,SFBGS00D.esm,0x008754
+SFBGS00DPOIYG01Ext,Explorer's Refuge,POI template,Free Lanes,SFBGS00D.esm,0x011662
+SFFLDR021,Decommissioned Missile Silo,POI template,Free Lanes,SFBGS00D.esm,0x026C94
+SFFLDR021xExt01,Decommissioned UC Missile Silo,POI template,Free Lanes,SFBGS00D.esm,0x023B66
+SFFLDR022Ext01,Mineral Farm,POI template,Free Lanes,SFBGS00D.esm,0x020482
+SFFLDR023Ext01,Meteorite Mine,POI template,Free Lanes,SFBGS00D.esm,0x025687
+SFFLDR023Ext02,Meteorite Mine,POI template,Free Lanes,SFBGS00D.esm,0x025686
+SFFLDR024ext01,Forgotten VIP Vault,POI template,Free Lanes,SFBGS00D.esm,0x0373C3
+SFFLDR025Ext01,Concrete Plant,POI template,Free Lanes,SFBGS00D.esm,0x03077C
+SFFLDR025Ext02,Concrete Plant,POI template,Free Lanes,SFBGS00D.esm,0x03077A
+SFFLDR025Ext03,Concrete Plant,POI template,Free Lanes,SFBGS00D.esm,0x030776
+SFFLDR025Ext04,Concrete Plant,POI template,Free Lanes,SFBGS00D.esm,0x03077D
+SFFLDR025Ext05,Concrete Plant,POI template,Free Lanes,SFBGS00D.esm,0x030774
+SFFLDR025Ext06,Concrete Plant,POI template,Free Lanes,SFBGS00D.esm,0x030778
+SFFLDR025Ext07,Concrete Plant,POI template,Free Lanes,SFBGS00D.esm,0x030777
+SFFLDR025Ext08,Concrete Plant,POI template,Free Lanes,SFBGS00D.esm,0x03077B
+SFFLDR025Ext09,Concrete Plant,POI template,Free Lanes,SFBGS00D.esm,0x03077E
+SFFLDR026Ext01,Illicit Surgery Center,POI template,Free Lanes,SFBGS00D.esm,0x05DC00
+SFTA04OutpostExt01,DR035 Outpost Location,POI template,Trackers Alliance,sfta04.esm,0x001081
+SFTEROutpostFCExt01,Freestar Collective Outpost,POI template,Terran Armada,SFBGS050.esm,0x02B00E
+SFTEROutpostFCExt02,Freestar Collective Outpost,POI template,Terran Armada,SFBGS050.esm,0x02B00B
+SFTEROutpostFCExt03,Freestar Collective Outpost,POI template,Terran Armada,SFBGS050.esm,0x02B010
+SFTEROutpostFCExt04,Freestar Collective Outpost,POI template,Terran Armada,SFBGS050.esm,0x02B00A
+SFTEROutpostR1Ext01,Ryujin Industries Outpost,POI template,Terran Armada,SFBGS050.esm,0x02B03E
+SFTEROutpostRIExt02,Ryujin Industries Outpost,POI template,Terran Armada,SFBGS050.esm,0x02B03F
+SFTEROutpostRIExt03,Ryujin Industries Outpost,POI template,Terran Armada,SFBGS050.esm,0x02B036
+SFTEROutpostRIExt04,Ryujin Industries Outpost,POI template,Terran Armada,SFBGS050.esm,0x02B037
+SFTEROutpostUCExt01,United Colonies Outpost,POI template,Terran Armada,SFBGS050.esm,0x02B079
+SFTEROutpostUCExt02,United Colonies Outpost,POI template,Terran Armada,SFBGS050.esm,0x02B078
+SFTEROutpostUCExt03,United Colonies Outpost,POI template,Terran Armada,SFBGS050.esm,0x02B07B
+SFTEROutpostUCExt04,United Colonies Outpost,POI template,Terran Armada,SFBGS050.esm,0x02B074
+TraitEnergeticRiftingSM01Int,Thermal Rise,POI template,Base game,Starfield.esm,0x28FF33
+CityNeonEuphorikaDisciplesCUT,Euphorika,cut content,Base game,Starfield.esm,0x15DB7E
+CityNeonTerrabrewCUT,Neon Terrabrew CUT,cut content,Base game,Starfield.esm,0x051BB7
+NeonExecutiveHouse01CUT,Executive House,cut content,Base game,Starfield.esm,0x2BF4E5
+NeonGrathEstate01CUT,Grath Estate,cut content,Base game,Starfield.esm,0x2BF4E3
+OEOB002,,no name,Base game,Starfield.esm,0x233BFF
+OEOB003,,no name,Base game,Starfield.esm,0x233BFE
+OEOB004,,no name,Base game,Starfield.esm,0x233C01
+OEOB005,,no name,Base game,Starfield.esm,0x233C02
+SFBGS001OE01Int01,,no name,Shattered Space,ShatteredSpace.esm,0x0EDF4A
+SFBGS001OE03Int,,no name,Shattered Space,ShatteredSpace.esm,0x0FBEE5
+AkilaJansenShipCreatedExterior,Akila Jansen Ship Created,ship template,Base game,Starfield.esm,0x029A06
+AkilaJansenShipCreatedInterior,Akila Jansen Ship Created,ship template,Base game,Starfield.esm,0x029A07
+CargoShipJane01CreatedExterior,Cargo Ship Jane 01 Created,ship template,Base game,Starfield.esm,0x1166ED
+CargoShipJane01CreatedInterior,Cargo Ship Jane 01 Created,ship template,Base game,Starfield.esm,0x1166EC
+CF02RaganaShipCreatedExterior,CF 02 Ragana Ship Created,ship template,Base game,Starfield.esm,0x049885
+CF02RaganaShipCreatedInterior,CF 02 Ragana Ship Created,ship template,Base game,Starfield.esm,0x049886
+ColonyCTaiyoReef01seDerelictCreatedExterior,Colony C Taiyo Reef 01 se Derelict Created,ship template,Base game,Starfield.esm,0x13F2E2
+ColonyCTaiyoReef01seDerelictCreatedInterior,Colony C Taiyo Reef 01 se Derelict Created,ship template,Base game,Starfield.esm,0x13F2A7
+COMAndrejaQuestJaedaShipCreatedExterior,COM Andreja Quest Jaeda Ship Created,ship template,Base game,Starfield.esm,0x1D98DF
+COMAndrejaQuestJaedaShipCreatedInterior,COM Andreja Quest Jaeda Ship Created,ship template,Base game,Starfield.esm,0x1D98DD
+COMAndrejaQuestJaedaShipNewCreatedExterior,COM Andreja Quest Jaeda Ship New Created,ship template,Base game,Starfield.esm,0x0994BC
+COMAndrejaQuestJaedaShipNewCreatedInterior,COM Andreja Quest Jaeda Ship New Created,ship template,Base game,Starfield.esm,0x0994BA
+DR019ShipCreatedExterior,Ship Created,ship template,Base game,Starfield.esm,0x0F48FF
+FC03NiaKaluShip01CreatedExterior,FC 03 Nia Kalu Ship 01 Created,ship template,Base game,Starfield.esm,0x15EA82
+FC03NiaKaluShip01CreatedInterior,Nia Kalu's Ship,ship template,Base game,Starfield.esm,0x15EA8A
+FC06ClinicCRR58Ship01CreatedExterior,FC 06 Clinic CRR 58 Ship 01 Created,ship template,Base game,Starfield.esm,0x08BA09
+KgcShipEncShipSpacerBJackal02CreatedExterior,Enc Ship Spacer B Jackal 02 Created,ship template,Watchtower,kinggathcreations_spaceship.esm,0x0800F0
+KgcShipEncShipSpacerBJackal02CreatedInterior,Enc Ship Spacer B Jackal 02 Created,ship template,Watchtower,kinggathcreations_spaceship.esm,0x0800EF
+kgcShipGBFMSHIPMcClarenceCreatedExterior,GBFMSHIP Mc Clarence Created,ship template,Watchtower,kinggathcreations_spaceship.esm,0x0091D5
+kgcShipGBFMSHIPMcClarenceCreatedInterior,GBFMSHIP Mc Clarence Created,ship template,Watchtower,kinggathcreations_spaceship.esm,0x0091D3
+kgcShipGBFMSHIPMQ02CorvetteCreatedExterior,GBFMSHIPMQ 02 Corvette Created,ship template,Watchtower,kinggathcreations_spaceship.esm,0x0A2D61
+kgcShipGBFMSHIPNovaCorvetteCreatedExterior,GBFMSHIP Nova Corvette Created,ship template,Watchtower,kinggathcreations_spaceship.esm,0x009CC5
+kgcShipGBFMSHIPNovaCorvetteCreatedInterior,GBFMSHIP Nova Corvette Created,ship template,Watchtower,kinggathcreations_spaceship.esm,0x009CC3
+kgcShipGBFMSHIPTorinShipCreatedExterior,GBFMSHIP Torin Ship Created,ship template,Watchtower,kinggathcreations_spaceship.esm,0x00135F
+kgcShipGBFMSHIPTorinShipCreatedInterior,GBFMSHIP Torin Ship Created,ship template,Watchtower,kinggathcreations_spaceship.esm,0x001313
+kgcShipMQ05SpawnSpace,MQ 05 Spawn Space,ship template,Watchtower,kinggathcreations_spaceship.esm,0x07E0CF
+kgcShipSpawnSpace,Spawn Space,ship template,Watchtower,kinggathcreations_spaceship.esm,0x000C1C
+LC043SYStationShipCreatedExterior,SY-920,ship template,Base game,Starfield.esm,0x0F8E35
+LC056MayaCruzHideoutStationCreatedExterior01,Maya Cruz Hideout Station Created,ship template,Base game,Starfield.esm,0x1F5C7D
+LC082VigilanceShipCreatedExterior,Vigilance Ship Created,ship template,Base game,Starfield.esm,0x093068
+LC102ShipCreatedExterior,Ship Created,ship template,Base game,Starfield.esm,0x203B4F
+LC102SirenStarsShipNewCreatedExterior,Siren Stars Ship New Created,ship template,Base game,Starfield.esm,0x06F3DE
+LC102SirenStarsShipNewCreatedInterior,Siren Stars Ship New Created,ship template,Base game,Starfield.esm,0x06F4D4
+LC107LegacyShipCreatedExteriorDUPLICATE000,Legacy,ship template,Base game,Starfield.esm,0x050AE4
+LC118TheBeagleShipNEWCreatedExterior,The Beagle Ship NEW Created,ship template,Base game,Starfield.esm,0x213234
+LC118TheBeagleShipNEWCreatedInterior,The Beagle Ship NEW Created,ship template,Base game,Starfield.esm,0x213235
+LC118TheBlakeShipCreatedExterior,The Blake Ship Created,ship template,Base game,Starfield.esm,0x1F58ED
+LC130FreighterAHopetechJaneWellerShipCreatedExterior,Freighter A Hopetech Jane Weller Ship Created,ship template,Base game,Starfield.esm,0x0DB425
+LC130FreighterAHopetechJaneWellerShipCreatedInterior,Freighter A Hopetech Jane Weller Ship Created,ship template,Base game,Starfield.esm,0x0DB424
+LC131FreighterAHopetechLostCargoCreatedExterior,Freighter A Hopetech Lost Cargo Created,ship template,Base game,Starfield.esm,0x00B363
+LC131FreighterAHopetechLostCargoCreatedInterior,Freighter,ship template,Base game,Starfield.esm,0x0C382B
+LC133MarcoShipCreatedExterior,Marco Ship Created,ship template,Base game,Starfield.esm,0x1F5D9F
+LC138OrlaseShip01CreatedInterior,The Warlock's Ship,ship template,Base game,Starfield.esm,0x1452C0
+MQ102MoaraShipCreatedExterior,Moara's Ship,ship template,Base game,Starfield.esm,0x219EE7
+MQ102MoaraShipCreatedInterior,Moara's Ship,ship template,Base game,Starfield.esm,0x219EE8
+MQ106HelixCreatedExterior,The Helix,ship template,Base game,Starfield.esm,0x217158
+MQ106HelixCreatedInterior,The Helix,ship template,Base game,Starfield.esm,0x217159
+MQ202LC012TheScowCreatedExteriorDUPLICATE000,MQ 202 LC 012 The Scow Created Exterior DUPLICATE,ship template,Base game,Starfield.esm,0x23D4E1
+MQ207ScorpiusCreatedExterior,The Scorpius,ship template,Base game,Starfield.esm,0x217156
+MQ207ScorpiusCreatedInterior,The Scorpius,ship template,Base game,Starfield.esm,0x217157
+MS03JunoShipCreatedExterior,MS 03 Juno Ship Created,ship template,Base game,Starfield.esm,0x1A39A9
+MS03JunoShipCreatedExteriorNewNew,MS 03 Juno Ship Created Exterior New New,ship template,Base game,Starfield.esm,0x104ABF
+MS03JunoShipCreatedInterior,Juno Sihp,ship template,Base game,Starfield.esm,0x1A39AA
+MS03JunoShipCreatedInteriorDungeon,Juno,ship template,Base game,Starfield.esm,0x3123C2
+PersonalAStroudNarcissus01seDerelictCreatedExterior,Personal A Stroud Narcissus 01 se Derelict Created,ship template,Base game,Starfield.esm,0x13F2A6
+PersonalAStroudNarcissus01seDerelictCreatedInterior,Personal A Stroud Narcissus 01 se Derelict Created,ship template,Base game,Starfield.esm,0x13F2A5
+RL048ColenderShipBuiltCreatedExterior,Colender Ship Built Created,ship template,Base game,Starfield.esm,0x01FB21
+RL048ColenderShipCreatedExterior,Colender Ship Created,ship template,Base game,Starfield.esm,0x0328A5
+RL083ShipyardShipCreatedExterior,Shipyard Ship Created,ship template,Base game,Starfield.esm,0x214660
+RL088ShipCreatedExterior,Ship Created,ship template,Base game,Starfield.esm,0x214661
+RL088ShipNEWCreatedExterior,Ship NEW Created,ship template,Base game,Starfield.esm,0x0F71A8
+SEAC01EliteCrewEncounterBettyShipCreatedExterior,SEAC 01 Elite Crew Encounter Betty Ship Created,ship template,Base game,Starfield.esm,0x0DA91A
+SEAC01EliteCrewEncounterBettyShipCreatedInterior,SEAC 01 Elite Crew Encounter Betty Ship Created,ship template,Base game,Starfield.esm,0x0DBF69
+SEAF05ShipCreatedExterior,SEAF 05 Ship Created,ship template,Base game,Starfield.esm,0x22035D
+seAG01FreighterBStroudVenture01bCreatedExteriorv2,se AG 01 Freighter B Stroud Venture 01 b Created Exteriorv 2,ship template,Base game,Starfield.esm,0x078CFD
+seAG01FreighterBStroudVenture01bCreatedInteriorv2,se AG 01 Freighter B Stroud Venture 01 b Created Interiorv 2,ship template,Base game,Starfield.esm,0x078CFE
+seck01CargoAGeneric02CreatedExterior,seck 01 Cargo A Generic 02 Created,ship template,Base game,Starfield.esm,0x02C785
+seck01CargoAGeneric02CreatedInterior,seck 01 Cargo A Generic 02 Created,ship template,Base game,Starfield.esm,0x02C786
+SECK02BHopetechPCH01CreatedExterior,SECK 02 B Hopetech PCH 01 Created,ship template,Base game,Starfield.esm,0x007271
+SECK02BHopetechPCH01CreatedInterior,SECK 02 B Hopetech PCH 01 Created,ship template,Base game,Starfield.esm,0x007272
+SEJM01ADeimosLongsword01CreatedExterior,SEJM 01 A Deimos Longsword 01 Created,ship template,Base game,Starfield.esm,0x37A56B
+SEJM01ADeimosLongsword01CreatedInterior,SEJM 01 A Deimos Longsword 01 Created,ship template,Base game,Starfield.esm,0x37A56C
+SEJM02BDeimosBireme01bCreatedExterior,SEJM 02 B Deimos Bireme 01 b Created,ship template,Base game,Starfield.esm,0x0F3D3D
+SEJM02BDeimosBireme01bCreatedInterior,SEJM 02 B Deimos Bireme 01 b Created,ship template,Base game,Starfield.esm,0x140142
+SEJM03CargoBGeneric04CreatedExterior,SEJM 03 Cargo B Generic 04 Created,ship template,Base game,Starfield.esm,0x28E7C3
+SEJM03CargoBGeneric04CreatedInterior,SEJM 03 Cargo B Generic 04 Created,ship template,Base game,Starfield.esm,0x28E7C4
+SEKT02ShipPartyCruiseCreatedExterior,SEKT 02 Ship Party Cruise Created,ship template,Base game,Starfield.esm,0x006FCB
+SEKT02ShipPartyCruiseCreatedInterior,SEKT 02 Ship Party Cruise Created,ship template,Base game,Starfield.esm,0x006FD3
+SEKT07DestroyerBDeimosNebula01DerelictCreatedExterior,SEKT 07 Destroyer B Deimos Nebula 01 Derelict Created,ship template,Base game,Starfield.esm,0x0ECFEC
+SEKT07DestroyerBDeimosNebula01DerelictCreatedInterior,SEKT 07 Destroyer B Deimos Nebula 01 Derelict Created,ship template,Base game,Starfield.esm,0x0ECFED
+SEKT08CargoAGeneric04CreatedExterior,SEKT 08 Cargo A Generic 04 Created,ship template,Base game,Starfield.esm,0x204A27
+SEKT08CargoAGeneric04CreatedInterior,SEKT 08 Cargo A Generic 04 Created,ship template,Base game,Starfield.esm,0x204A28
+SEKT09FreighterBHopetechPCH01DerelictCreatedExterior,SEKT 09 Freighter B Hopetech PCH 01 Derelict Created,ship template,Base game,Starfield.esm,0x003C6F
+SEKT09FreighterBHopetechPCH01DerelictCreatedInterior,SEKT 09 Freighter B Hopetech PCH 01 Derelict Created,ship template,Base game,Starfield.esm,0x003C6E
+SEKT10DestroyerBStroudPrivateer01DerelictCreatedExterior,SEKT 10 Destroyer B Stroud Privateer 01 Derelict Created,ship template,Base game,Starfield.esm,0x15DEDF
+SEKT10DestroyerBStroudPrivateer01DerelictCreatedInterior,SEKT 10 Destroyer B Stroud Privateer 01 Derelict Created,ship template,Base game,Starfield.esm,0x15DEE0
+SEKT11DestroyerBDeimosNebula01CreatedExterior,SEKT 11 Destroyer B Deimos Nebula 01 Created,ship template,Base game,Starfield.esm,0x0073B8
+SEKT11DestroyerBDeimosNebula01CreatedInterior,SEKT 11 Destroyer B Deimos Nebula 01 Created,ship template,Base game,Starfield.esm,0x0073C7
+SEKT12CombatBGeneric03CreatedExterior,SEKT 12 Combat B Generic 03 Created,ship template,Base game,Starfield.esm,0x205874
+SEKT12CombatBGeneric03CreatedInterior,SEKT 12 Combat B Generic 03 Created,ship template,Base game,Starfield.esm,0x205875
+SEKT13FreighterBDeimosBireme01DerelictCreatedExterior,SEKT 13 Freighter B Deimos Bireme 01 Derelict Created,ship template,Base game,Starfield.esm,0x041A1D
+SEKT13FreighterBDeimosBireme01DerelictCreatedInterior,SEKT 13 Freighter B Deimos Bireme 01 Derelict Created,ship template,Base game,Starfield.esm,0x14BDE5
+SEKT14FreighterBHopetechPCH01CreatedExterior,SEKT 14 Freighter B Hopetech PCH 01 Created,ship template,Base game,Starfield.esm,0x3ADB2F
+SEKT14FreighterBHopetechPCH01CreatedInterior,SEKT 14 Freighter B Hopetech PCH 01 Created,ship template,Base game,Starfield.esm,0x3ADB30
+SESD04DerelictShipNewCreatedExterior,SESD 04 Derelict Ship New Created,ship template,Base game,Starfield.esm,0x06FCF0
+SESD04DerelictShipNewCreatedInterior,SESD 04 Derelict Ship New Created,ship template,Base game,Starfield.esm,0x06FCF1
+SESD05DerelictShipNewCreatedExterior,SESD 05 Derelict Ship New Created,ship template,Base game,Starfield.esm,0x06FCEE
+SESD05DerelictShipNewCreatedInterior,SESD 05 Derelict Ship New Created,ship template,Base game,Starfield.esm,0x06FCEF
+SESD06DerelictShipNewCreatedExterior,SESD 06 Derelict Ship New Created,ship template,Base game,Starfield.esm,0x06FCEC
+SESD06DerelictShipNewCreatedInterior,SESD 06 Derelict Ship New Created,ship template,Base game,Starfield.esm,0x06FCED
+SESD07DerelictShipNewCreatedExterior,SESD 07 Derelict Ship New Created,ship template,Base game,Starfield.esm,0x06FCEA
+SESD07DerelictShipNewCreatedInterior,SESD 07 Derelict Ship New Created,ship template,Base game,Starfield.esm,0x06FCEB
+SESD08DerelictShipNewCreatedExterior,SESD 08 Derelict Ship New Created,ship template,Base game,Starfield.esm,0x0FBC19
+SESD08DerelictShipNewCreatedInterior,SESD 08 Derelict Ship New Created,ship template,Base game,Starfield.esm,0x0FBC17
+SESD09DerelictShipNewCreatedExterior,SESD 09 Derelict Ship New Created,ship template,Base game,Starfield.esm,0x105FB0
+SESD09DerelictShipNewCreatedInterior,SESD 09 Derelict Ship New Created,ship template,Base game,Starfield.esm,0x038817
+SESD10DerelictShipNewCreatedExterior,SESD 10 Derelict Ship New Created,ship template,Base game,Starfield.esm,0x151036
+SESD10DerelictShipNewCreatedInterior,SESD 10 Derelict Ship New Created,ship template,Base game,Starfield.esm,0x151034
+SESP01FreighterANovaEconohaul02CreatedExterior,SESP 01 Freighter A Nova Econohaul 02 Created,ship template,Base game,Starfield.esm,0x2133FB
+SESP01FreighterANovaEconohaul02CreatedInterior,SESP 01 Freighter A Nova Econohaul 02 Created,ship template,Base game,Starfield.esm,0x2133FC
+SettleECSConstantShipCreatedExterior,ECS Constant Ship Created,ship template,Base game,Starfield.esm,0x0434ED
+SettleECSConstantShipCreatedInterior,ECS Constant Ship Created,ship template,Base game,Starfield.esm,0x1F6716
+SEZW06CargoAGenericMULE01CreatedExterior,SEZW 06 Cargo A Generic MULE 01 Created,ship template,Base game,Starfield.esm,0x15B267
+SEZW06CargoAGenericMULE01CreatedInterior,SEZW 06 Cargo A Generic MULE 01 Created,ship template,Base game,Starfield.esm,0x15D947
+SEZW08BigShipCreatedExterior,SEZW 08 Big Ship Created,ship template,Base game,Starfield.esm,0x12C069
+SEZW08BigShipCreatedInterior,SEZW 08 Big Ship Created,ship template,Base game,Starfield.esm,0x12C06C
+SFFLMS02ShipCreatedExterior,MS 02 Ship Created,ship template,Free Lanes,SFBGS00D.esm,0x05042D
+SFFLMS02ShipCreatedInterior,MS 02 Ship Created,ship template,Free Lanes,SFBGS00D.esm,0x05042B
+SFFLSE01CreatedExterior,SE 01 Created,ship template,Free Lanes,SFBGS00D.esm,0x047DCF
+SFFLSEEC01CargoShipCreatedExterior,SEEC 01 Cargo Ship Created,ship template,Free Lanes,SFBGS00D.esm,0x040D8D
+SFFLSEEC01CargoShipCreatedInterior,SEEC 01 Cargo Ship Created,ship template,Free Lanes,SFBGS00D.esm,0x040D8E
+SFFLSEEC02Celestial01CreatedExterior,SEEC 02 Celestial 01 Created,ship template,Free Lanes,SFBGS00D.esm,0x072FC3
+SFFLSEEC02Celestial01CreatedInterior,SEEC 02 Celestial 01 Created,ship template,Free Lanes,SFBGS00D.esm,0x072FC4
+SFFLSEEC03CargoAGenericMULE01CreatedExterior,SEEC 03 Cargo A Generic MULE 01 Created,ship template,Free Lanes,SFBGS00D.esm,0x04F924
+SFFLSEEC03CargoAGenericMULE01CreatedInterior,SEEC 03 Cargo A Generic MULE 01 Created,ship template,Free Lanes,SFBGS00D.esm,0x04F8FB
+SFFLSEEC07GalBankStormrider01CreatedExterior,SEEC 07 Gal Bank Stormrider 01 Created,ship template,Free Lanes,SFBGS00D.esm,0x068043
+SFFLSEEC07GalBankStormrider01CreatedInterior,SEEC 07 Gal Bank Stormrider 01 Created,ship template,Free Lanes,SFBGS00D.esm,0x06800A
+SFTA00DecoyShipCreatedExterior,Decoy Ship Created,ship template,Trackers Alliance,SFBGS003.esm,0x00A892
+SFTA00DecoyShipCreatedInterior,Decoy Ship Created,ship template,Trackers Alliance,SFBGS003.esm,0x00551A
+SFTA00JunkerShipCreatedExterior,Junker Ship Created,ship template,Trackers Alliance,SFBGS003.esm,0x0003E9
+SFTA00JunkerShipCreatedInterior,Junker Ship Created,ship template,Trackers Alliance,SFBGS003.esm,0x0047E4
+SFTA06SpacetrukCreatedExterior,Spacetruk Created,ship template,Trackers Alliance,sfta06.esm,0x00160F
+SFTA06SpacetrukCreatedInterior,Spacetruk Created,ship template,Trackers Alliance,sfta06.esm,0x001831
+SFTA06SpacetrukSpaceCreatedExterior,Spacetruk Space Created,ship template,Trackers Alliance,sfta06.esm,0x00A54D
+SFTA06SpacetrukSpaceCreatedInterior,Spacetruk Space Created,ship template,Trackers Alliance,sfta06.esm,0x00A54E
+SFTERAssaultPlatform001CreatedExteriorSpace,Assault Platform 001 Created Exterior Space,ship template,Terran Armada,SFBGS050.esm,0x043C48
+SFTERAssaultShip001CreatedExterior,Assault Ship 001 Created,ship template,Terran Armada,SFBGS050.esm,0x01AB8D
+SFTERAssaultShip001DestroyedCreatedExterior,Assault Ship 001 Destroyed Created,ship template,Terran Armada,SFBGS050.esm,0x0AB27A
+SFTERAssaultShip001DestroyedCreatedInterior,Assault Ship 001 Destroyed Created,ship template,Terran Armada,SFBGS050.esm,0x0AB27B
+SFTERAssaultShip002CreatedExterior,Assault Ship 002 Created,ship template,Terran Armada,SFBGS050.esm,0x01AB8C
+SFTERAssaultShipDestroyed002CreatedExterior,Assault Ship Destroyed 002 Created,ship template,Terran Armada,SFBGS050.esm,0x073D30
+SFTERLC001ShipCreatedExterior,Opulence of the Stars,ship template,Terran Armada,SFBGS050.esm,0x01B11B
+SFTERLC03UnifierShipCreatedExterior,Unifier Ship Created,ship template,Terran Armada,SFBGS050.esm,0x0A0656
+SFTERMQ03LvlShipShieldAmplifierCreatedExterior,MQ 03 Lvl Ship Shield Amplifier Created,ship template,Terran Armada,SFBGS050.esm,0x0A38DA
+SFTERMQ03LvlShipShieldAmplifierCreatedInterior,MQ 03 Lvl Ship Shield Amplifier Created,ship template,Terran Armada,SFBGS050.esm,0x0A38D9
+SFTERMQ03LvlShipShieldAmplifierDestroyedCreatedExterior,MQ 03 Lvl Ship Shield Amplifier Destroyed Created,ship template,Terran Armada,SFBGS050.esm,0x0ABD65
+SFTERMQ03LvlShipShieldAmplifierDestroyedCreatedInterior,MQ 03 Lvl Ship Shield Amplifier Destroyed Created,ship template,Terran Armada,SFBGS050.esm,0x0ABD66
+SG02JacquelynShipNewCreatedExteriorFINAL,SG 02 Jacquelyn Ship New Created Exterior FINAL,ship template,Base game,Starfield.esm,0x054C77
+SG02JacquelynShipNewCreatedInteriorFINAL,SG 02 Jacquelyn Ship New Created Interior FINAL,ship template,Base game,Starfield.esm,0x054C78
+SG02StarStationCreatedExterior,SG 02 Star Station Created,ship template,Base game,Starfield.esm,0x157F5D
+SG02StarStationCreatedInterior,Derelict Starstation,ship template,Base game,Starfield.esm,0x157F5C
+StationTheClinicShipCreatedExterior,Station The Clinic Ship Created,ship template,Base game,Starfield.esm,0x1DEBE7
+StationUniqueTheKeyDerelict01CreatedExterior,Station Unique The Key Derelict 01 Created,ship template,Base game,Starfield.esm,0x021364
+StationUniqueTheKeyDerelict02CreatedExterior,Station Unique The Key Derelict 02 Created,ship template,Base game,Starfield.esm,0x021363
+TheDenStationShipCreatedExterior,The Den Station Ship Created,ship template,Base game,Starfield.esm,0x214663
+TridentLuxeryShipCreatedExterior,Trident Luxery Ship Created,ship template,Base game,Starfield.esm,0x222A36
+UC01SimulationPlayerShipClassBCreatedExterior,UC 01 Simulation Player Ship Class B Created,ship template,Base game,Starfield.esm,0x1E35A4
+UC01SimulationPlayerShipClassBCreatedInterior,UC 01 Simulation Player Ship Class B Created,ship template,Base game,Starfield.esm,0x1E35A5
+UC06OrlaseShipCreatedExteriorv2,UC 06 Orlase Ship Created Exteriorv 2,ship template,Base game,Starfield.esm,0x172E26
+xMQ202LC012TheScowCreatedInterior,x MQ 202 LC 012 The Scow Created,ship template,Base game,Starfield.esm,0x1DBCA3
+ZWPOIShellStroudBFreighter01CreatedInterior,ZWPOI Shell Stroud B Freighter 01 Created,ship template,Base game,Starfield.esm,0x2188FE
+aaaMarkers,aaa Markers,test or debug cell,Base game,Starfield.esm,0x012998
+aaaMarkersSFBGS003,aaa Markers SFBGS 3,test or debug cell,Trackers Alliance,SFBGS003.esm,0x000CF3
+AACTEST,AACTEST,test or debug cell,Base game,Starfield.esm,0x0E6E45
+AATestCellTemplate,TestCellTemplate,test or debug cell,Base game,Starfield.esm,0x0C9651
+AF005TraitEnablers,AF 005 Trait Enablers,test or debug cell,Base game,Starfield.esm,0x036E32
+AndrejaHoldingCell,Andreja Holding,test or debug cell,Base game,Starfield.esm,0x002BC4
+BarrettHoldingCell,Holding Cell (Barrett's Quest),test or debug cell,Base game,Starfield.esm,0x17C11D
+BarrettTempleTemp,Temple Planet (Barrett Quest),test or debug cell,Base game,Starfield.esm,0x19B078
+BoostPackTestArea,Boost Pack Test Area,test or debug cell,Base game,Starfield.esm,0x029D59
+CityAkilaAggiesOLD,Akila Aggies OLD,test or debug cell,Base game,Starfield.esm,0x21EBE5
+CityAkilaMissionHoldingCell,Akila City,test or debug cell,Base game,Starfield.esm,0x06B63E
+CityAkilaMuseumOLD,Akila City,test or debug cell,Base game,Starfield.esm,0x25E0EF
+CityCydoniaMissionHoldingCell,Cydonia,test or debug cell,Base game,Starfield.esm,0x21A0A0
+CityNeonMissionHoldingCell,Neon,test or debug cell,Base game,Starfield.esm,0x21848A
+CityNewAtlantisApartmentTEMPLATE,Player House Apartment,test or debug cell,Base game,Starfield.esm,0x21966F
+CityNewAtlantisMissionHoldingCell,New Atlantis,test or debug cell,Base game,Starfield.esm,0x21A09F
+CraterPlaytest01,Playtest,test or debug cell,Shattered Space,ShatteredSpace.esm,0x0485E2
+CraterPlaytest02,Playtest 2,test or debug cell,Shattered Space,ShatteredSpace.esm,0x0485DA
+CraterPlaytest03,Scaled Citadel,test or debug cell,Shattered Space,ShatteredSpace.esm,0x0485DF
+CrimeGoldHoldingCell,Crime Gold Holding,test or debug cell,Base game,Starfield.esm,0x09380A
+CrimsonFleetAliasCell,Crimson Fleet Alias,test or debug cell,Base game,Starfield.esm,0x01BD56
+CTEST,CTEST,test or debug cell,Base game,Starfield.esm,0x14605D
+CTESTCOPY0000,CTESTCOPY,test or debug cell,Trackers Alliance,SFBGS003.esm,0x000C55
+CTESTDark,CTEST Dark,test or debug cell,Base game,Starfield.esm,0x2DDDDC
+CTESTEC,CTESTEC,test or debug cell,Free Lanes,SFBGS00D.esm,0x040705
+CTESTGriffin,CTEST Griffin,test or debug cell,Free Lanes,SFBGS00D.esm,0x07D5D4
+CTESTHQ,Trackers Alliance Test HQ,test or debug cell,Trackers Alliance,SFBGS003.esm,0x000036
+CTESTIgor,CTEST Igor,test or debug cell,Base game,Starfield.esm,0x0ECD3B
+CTESTJM,CTESTJM,test or debug cell,Shattered Space,ShatteredSpace.esm,0x00D872
+CTESTMarty,CTEST Marty,test or debug cell,Shattered Space,ShatteredSpace.esm,0x06D12E
+CTESTMilliwhale,CTEST Milliwhale,test or debug cell,Free Lanes,SFBGS00D.esm,0x06E2BE
+CTESTzw,CTES Tzw,test or debug cell,Base game,Starfield.esm,0x12FC52
+CydoniaHoldingCell,Cydonia Holding,test or debug cell,Base game,Starfield.esm,0x23E9B8
+CydoniaMainLevelOLD,CydoniaMainLevel,test or debug cell,Base game,Starfield.esm,0x2A2632
+DebugAIJumping,Debug AI Jumping,test or debug cell,Base game,Starfield.esm,0x0048A3
+DebugAudioCrowdVolumes,Debug Audio Crowd Volumes,test or debug cell,Base game,Starfield.esm,0x04BF15
+DebugAudioMarkers,Akila Guard Barracks,test or debug cell,Base game,Starfield.esm,0x0341F6
+DebugBryanCell,Bryan,test or debug cell,Base game,Starfield.esm,0x087C0A
+DebugCreatureAmbush,Creature Ambush,test or debug cell,Base game,Starfield.esm,0x128581
+DebugDaryl01,Daryl,test or debug cell,Base game,Starfield.esm,0x1FCBCC
+DebugDefaultScripts,Debug Default Scripts Location,test or debug cell,Base game,Starfield.esm,0x2CBE71
+DebugLocRefTypes,Cody's Hill,test or debug cell,Base game,Starfield.esm,0x2CF381
+DebugRange,Debug Range,test or debug cell,Base game,Starfield.esm,0x09BD2A
+DebugTraitTargets,Trait Targets,test or debug cell,Base game,Starfield.esm,0x23CEB0
+ExampleLocationMarkup,Location Markup Example Cell,test or debug cell,Base game,Starfield.esm,0x283387
+FABHoldingCell,FAB Holding,test or debug cell,Base game,Starfield.esm,0x269584
+FCHoldingCell,FC Holding,test or debug cell,Base game,Starfield.esm,0x0D5B2F
+JamesGCtest01,Ctest,test or debug cell,Free Lanes,SFBGS00D.esm,0x029C2C
+JamesGCtest02,James G Ctest 2,test or debug cell,Free Lanes,SFBGS00D.esm,0x029C2B
+JMTest,JM Test,test or debug cell,Free Lanes,SFBGS00D.esm,0x01F21D
+kgcShipFauxOutpostHoldingcell,Your Fleet Location - Outpost,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x0FE902
+kgcShipGBFMSHIPTemplateBattleship01CreatedExterior,GBFMSHIP Template Battleship 01 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x11390E
+kgcShipGBFMSHIPTemplateBattleship01CreatedInterior,GBFMSHIP Template Battleship 01 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x11390C
+kgcShipGBFMSHIPTemplateBattleship02CreatedExterior,GBFMSHIP Template Battleship 02 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x116068
+kgcShipGBFMSHIPTemplateBattleship02CreatedInterior,GBFMSHIP Template Battleship 02 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x116066
+kgcShipGBFMSHIPTemplateBattleship03CreatedExterior,GBFMSHIP Template Battleship 03 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x1187DE
+kgcShipGBFMSHIPTemplateBattleship03CreatedInterior,GBFMSHIP Template Battleship 03 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x1187DC
+kgcShipGBFMSHIPTemplateCorvette01CreatedExterior,GBFMSHIP Template Corvette 01 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x11B008
+kgcShipGBFMSHIPTemplateCorvette01CreatedInterior,GBFMSHIP Template Corvette 01 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x11B006
+kgcShipGBFMSHIPTemplateCorvette02CreatedExterior,GBFMSHIP Template Corvette 02 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x11BB15
+kgcShipGBFMSHIPTemplateCorvette02CreatedInterior,GBFMSHIP Template Corvette 02 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x11BB13
+kgcShipGBFMSHIPTemplateCorvette03CreatedExterior,GBFMSHIP Template Corvette 03 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x11C622
+kgcShipGBFMSHIPTemplateCorvette03CreatedInterior,GBFMSHIP Template Corvette 03 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x11C620
+kgcShipGBFMSHIPTemplateCruiser01CreatedExterior,GBFMSHIP Template Cruiser 01 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x120DD4
+kgcShipGBFMSHIPTemplateCruiser01CreatedInterior,GBFMSHIP Template Cruiser 01 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x120DD2
+kgcShipGBFMSHIPTemplateCruiser02CreatedExterior,GBFMSHIP Template Cruiser 02 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x12808A
+kgcShipGBFMSHIPTemplateCruiser02CreatedInterior,GBFMSHIP Template Cruiser 02 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x128088
+kgcShipGBFMSHIPTemplateCruiser03CreatedExterior,GBFMSHIP Template Cruiser 03 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x12F348
+kgcShipGBFMSHIPTemplateCruiser03CreatedInterior,GBFMSHIP Template Cruiser 03 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x12F346
+kgcShipGBFMSHIPTemplateDestroyer01CreatedExterior,GBFMSHIP Template Destroyer 01 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x11D12F
+kgcShipGBFMSHIPTemplateDestroyer01CreatedInterior,GBFMSHIP Template Destroyer 01 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x11D12D
+kgcShipGBFMSHIPTemplateDestroyer02CreatedExterior,GBFMSHIP Template Destroyer 02 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x11E566
+kgcShipGBFMSHIPTemplateDestroyer02CreatedInterior,GBFMSHIP Template Destroyer 02 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x11E564
+kgcShipGBFMSHIPTemplateDestroyer03CreatedExterior,GBFMSHIP Template Destroyer 03 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x11F99D
+kgcShipGBFMSHIPTemplateDestroyer03CreatedInterior,GBFMSHIP Template Destroyer 03 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x11F99B
+kgcShipGBFMSHIPTemplateDrone01CreatedExterior,GBFMSHIP Template Drone 01 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x0AEFD3
+kgcShipGBFMSHIPTemplateDrone01CreatedInterior,GBFMSHIP Template Drone 01 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x0AEFD1
+kgcShipGBFMSHIPTemplateDrone02CreatedExterior,GBFMSHIP Template Drone 02 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x0AF736
+kgcShipGBFMSHIPTemplateDrone02CreatedInterior,GBFMSHIP Template Drone 02 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x0AF734
+kgcShipGBFMSHIPTemplateDrone03CreatedExterior,GBFMSHIP Template Drone 03 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x0AFE99
+kgcShipGBFMSHIPTemplateDrone03CreatedInterior,GBFMSHIP Template Drone 03 Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x0AFE97
+kgcShipGBFMSHIPTemplateGrenSledgebackCreatedExterior,GBFMSHIP Template Gren Sledgeback Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x0CC547
+kgcShipGBFMSHIPTemplateGrenSledgebackCreatedInterior,GBFMSHIP Template Gren Sledgeback Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x0CC545
+kgcShipGBFMSHIPTemplateMQ01DestroyerCreatedExterior,GBFMSHIP Template MQ 01 Destroyer Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x0B05FC
+kgcShipGBFMSHIPTemplateMQ01DestroyerCreatedInterior,GBFMSHIP Template MQ 01 Destroyer Created,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x0B05FA
+kgcShipHoldingCell,Holding,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x00080A
+kgcShipHoldingSpace,Holding Space,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x000834
+kgcShipscGenEmpty01,Watchtower Array,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x058B62
+kgcShipscGenEmpty02,Watchtower Array,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x058BA4
+kgcShipscGenEmpty03,Watchtower Array,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x058BE1
+kgcShipscGenEmpty04,Watchtower Array,test or debug cell,Watchtower,kinggathcreations_spaceship.esm,0x058C1F
+LGTShipInteriorIS,LGT Ship Interior IS,test or debug cell,Base game,Starfield.esm,0x24F7BE
+LISFTERMQ02,LISFTERMQ 2,test or debug cell,Terran Armada,SFBGS050.esm,0x0156B8
+LISFTERMQ02BFacility,LISFTERMQ 02 B Facility,test or debug cell,Terran Armada,SFBGS050.esm,0x0238E4
+MattDQuestObjectHolderCell,Matt D Quest Object Holder,test or debug cell,Base game,Starfield.esm,0x18E24E
+MenuBarter,Holder for Menu Refs,test or debug cell,Base game,Starfield.esm,0x1955C5
+MenuContainer,Holder for Menu Refs,test or debug cell,Base game,Starfield.esm,0x1955C6
+MenuContainerPaperDoll,Menu Container Paper Doll,test or debug cell,Base game,Starfield.esm,0x06207E
+MenuCrafting,Holder for Menu Refs,test or debug cell,Base game,Starfield.esm,0x1955C3
+MenuData,Holder for Menu Refs,test or debug cell,Base game,Starfield.esm,0x1955C0
+MenuDataMenuItem,Menu Data Menu Item,test or debug cell,Base game,Starfield.esm,0x0A9A47
+MenuDataSlate,Holder for Menu Refs,test or debug cell,Base game,Starfield.esm,0x1955C4
+MenuDataSlateCOPY0000,Holder for Menu Refs,test or debug cell,Base game,Starfield.esm,0x07E96B
+MenuFaceGen,Holder for Menu Refs,test or debug cell,Base game,Starfield.esm,0x1955BF
+MenuInspect,Holder for Menu Refs,test or debug cell,Base game,Starfield.esm,0x0D3534
+MenuLightGen,Menu Light Gen,test or debug cell,Base game,Starfield.esm,0x092C81
+MenuResearch,Holder for Menu Refs,test or debug cell,Base game,Starfield.esm,0x1955C1
+MenuWorkshopBuilder,Holder for Menu Refs,test or debug cell,Base game,Starfield.esm,0x1955C2
+MQHoldingCell,MQ Holding,test or debug cell,Base game,Starfield.esm,0x2A04A7
+OEHoldingCell,OE Overlay Encounters Holding Cel,test or debug cell,Base game,Starfield.esm,0x10E2BB
+OESF001,,test or debug cell,Base game,Starfield.esm,0x2778B4
+QASmoke,QA Smoke,test or debug cell,Base game,Starfield.esm,0x2BE3A9
+QDTempInterior,QD Temp,test or debug cell,Base game,Starfield.esm,0x21FE4E
+QDTempInteriorCOPY0000,QD Temp Interior COPY,test or debug cell,Base game,Starfield.esm,0x08368F
+QDTempInteriorMDaniels,Temp Interior MDaniels,test or debug cell,Shattered Space,ShatteredSpace.esm,0x03AD08
+QDTempSpaceCell,QD Temp Space,test or debug cell,Base game,Starfield.esm,0x29D680
+QDTempSpaceCellCOPY0000,QD Temp Space Cell COPY,test or debug cell,Base game,Starfield.esm,0x17CE2F
+Rad01HoldingCell,Test Bar,test or debug cell,Base game,Starfield.esm,0x192DD6
+RIHoldingCell,Ryujin Industries Holding Cell - DO NOT DELETE,test or debug cell,Base game,Starfield.esm,0x18B716
+SBPuzzleTest01,SB Puzzle Test,test or debug cell,Base game,Starfield.esm,0x0FF418
+scAsteroidCaveTest,Asteroid Cave Test,test or debug cell,Base game,Starfield.esm,0x11F890
+scAsteroidCaveTest2,Asteroid Cave Test 2,test or debug cell,Base game,Starfield.esm,0x11F891
+scAutoPickup,Test SE Location,test or debug cell,Base game,Starfield.esm,0x1440AC
+scDBSERockyConstruction,DBSE Rocky Construction,test or debug cell,Base game,Starfield.esm,0x126297
+scGen01,Sensor Contact,test or debug cell,Base game,Starfield.esm,0x1DC274
+scGen01DebrisWarehouse,Gen 01 Debris Warehouse,test or debug cell,Base game,Starfield.esm,0x0287E5
+scGenEmpty01,Sensor Contact,test or debug cell,Base game,Starfield.esm,0x1DC275
+scGenEmpty02,Sensor Contact,test or debug cell,Base game,Starfield.esm,0x1D8555
+scGenEmpty03,Sensor Contact,test or debug cell,Base game,Starfield.esm,0x13D0B0
+scGenEmpty04,Sensor Contact,test or debug cell,Base game,Starfield.esm,0x1D8557
+scGenMinefield01,Sensor Contact,test or debug cell,Base game,Starfield.esm,0x1C6D28
+scGuardShipsReinforcements,Guard Ships Reinforcements,test or debug cell,Base game,Starfield.esm,0x3250F4
+scHoldingCell,Ryujin Industries Holding Cell - DO NOT DELETE,test or debug cell,Base game,Starfield.esm,0x128E96
+scMQ102Moara,Sensor Contact,test or debug cell,Base game,Starfield.esm,0x12EFD5
+scMS03JunoUniqueHoldingCell,MS 03 Juno Unique Holding,test or debug cell,Base game,Starfield.esm,0x1A03D3
+scPOIAF001,Battlefield Wreckage,test or debug cell,Base game,Starfield.esm,0x2233C7
+scPOIExperiment01,POI Experiment,test or debug cell,Base game,Starfield.esm,0x2B0BB7
+scPOIExperiment02,POI Experiment 2,test or debug cell,Base game,Starfield.esm,0x2B0BB6
+scPOIExperiment03,POI Experiment 3,test or debug cell,Base game,Starfield.esm,0x2B0BB5
+scPOIExperiment04,POI Experiment 4,test or debug cell,Base game,Starfield.esm,0x2B0BB4
+scPOIScaleTest,POI Scale Test,test or debug cell,Base game,Starfield.esm,0x2AFA25
+scRL046OLD,OLD,test or debug cell,Base game,Starfield.esm,0x2AFA26
+scRL064,,test or debug cell,Base game,Starfield.esm,0x21C1B1
+scRL073TheRingOLD,The Ring OLD,test or debug cell,Base game,Starfield.esm,0x26DD03
+scRL083,Autonomous Staryard,test or debug cell,Base game,Starfield.esm,0x28ED7A
+scSEDBPlasticBarrels,SEDB Plastic Barrels,test or debug cell,Base game,Starfield.esm,0x126296
+scSEGeneric,SE Location,test or debug cell,Base game,Starfield.esm,0x1DEE2A
+scSESF01,SESF,test or debug cell,Base game,Starfield.esm,0x1C067C
+scSESF04,SESF 4,test or debug cell,Base game,Starfield.esm,0x11D059
+scSFFLSE001,Sensor Contact,test or debug cell,Free Lanes,SFBGS00D.esm,0x07862E
+scSFFLSE002,Sensor Contact,test or debug cell,Free Lanes,SFBGS00D.esm,0x07D7C3
+scSFFLSE007,Sensor Contact,test or debug cell,Free Lanes,SFBGS00D.esm,0x0791C5
+scSFFLSE008,Sensor Contact,test or debug cell,Free Lanes,SFBGS00D.esm,0x07B2B7
+scSFFLSE009,Sensor Contact,test or debug cell,Free Lanes,SFBGS00D.esm,0x07B26A
+scSFFLSE010,Sensor Contact,test or debug cell,Free Lanes,SFBGS00D.esm,0x08477E
+scSFFLSE011,Sensor Contact,test or debug cell,Free Lanes,SFBGS00D.esm,0x0791C6
+scSFFLSE012,Sensor Contact,test or debug cell,Free Lanes,SFBGS00D.esm,0x079141
+scSFFLSE013,Sensor Contact,test or debug cell,Free Lanes,SFBGS00D.esm,0x07E1BC
+scSFFLSE014,Sensor Contact,test or debug cell,Free Lanes,SFBGS00D.esm,0x079183
+scSFFLSE017,Sensor Contact,test or debug cell,Free Lanes,SFBGS00D.esm,0x07862D
+scSFFLSE018,Sensor Contact,test or debug cell,Free Lanes,SFBGS00D.esm,0x07D7C4
+scSFFLSE030,Sensor Contact,test or debug cell,Free Lanes,SFBGS00D.esm,0x07E7B6
+scSFFLSE040,Sensor Contact,test or debug cell,Free Lanes,SFBGS00D.esm,0x07BB19
+scSFFLSE041,Sensor Contact,test or debug cell,Free Lanes,SFBGS00D.esm,0x07BB18
+scSFFLSE051,Sensor Contact,test or debug cell,Free Lanes,SFBGS00D.esm,0x07C7FC
+scSFFLSEBarren01,Sensor Contact,test or debug cell,Free Lanes,SFBGS00D.esm,0x091997
+scSFFLSEBarren02,Sensor Contact,test or debug cell,Free Lanes,SFBGS00D.esm,0x091994
+scSFFLSEBarren03,Sensor Contact,test or debug cell,Free Lanes,SFBGS00D.esm,0x091992
+scSFFLSEBarren04,Sensor Contact,test or debug cell,Free Lanes,SFBGS00D.esm,0x091991
+scSFFLSEBarren05,Sensor Contact,test or debug cell,Free Lanes,SFBGS00D.esm,0x091990
+scSFFLSEBarren06,Sensor Contact,test or debug cell,Free Lanes,SFBGS00D.esm,0x091993
+scSFFLSEBarren07,Sensor Contact,test or debug cell,Free Lanes,SFBGS00D.esm,0x09198F
+scSFFLSEEmpty01,Sensor Contact,test or debug cell,Free Lanes,SFBGS00D.esm,0x091998
+scSFFLSEEmpty02,Sensor Contact,test or debug cell,Free Lanes,SFBGS00D.esm,0x091996
+scSFFLSEEmpty03,Sensor Contact,test or debug cell,Free Lanes,SFBGS00D.esm,0x091995
+scSFTERAssaultPlatform001HoldingCell,Assault Platform SC,test or debug cell,Terran Armada,SFBGS050.esm,0x021083
+scSFTERAssaultShip001HoldingCell,Assault Ship,test or debug cell,Terran Armada,SFBGS050.esm,0x021081
+scSFTERAssaultShip002HoldingCell,Assault Ship,test or debug cell,Terran Armada,SFBGS050.esm,0x021082
+scSFTERLC002AsteroidMine,Machina Forge Prime,test or debug cell,Terran Armada,SFBGS050.esm,0x014BB1
+scSFTERMS02RelayNodeStation,Terran Relay Node,test or debug cell,Terran Armada,SFBGS050.esm,0x0AD145
+scSFTERMS02RelayStation01HoldingCell,Assault Ship,test or debug cell,Terran Armada,SFBGS050.esm,0x0AD146
+scSFTERRelayNodeStation,Terran Repeater,test or debug cell,Terran Armada,SFBGS050.esm,0x02B463
+scSFTERRelayStation01HoldingCell,Assault Ship,test or debug cell,Terran Armada,SFBGS050.esm,0x067EDE
+scSG03Mine03,SG 03 Mine 3,test or debug cell,Base game,Starfield.esm,0x1BAFF9
+scStationTheKeyDebugStart,Station The Key Debug Start,test or debug cell,Base game,Starfield.esm,0x07BB91
+scZW08,ZW 8,test or debug cell,Base game,Starfield.esm,0x12C06D
+scZW14,ZW 14,test or debug cell,Base game,Starfield.esm,0x05EAF3
+scZW15,ZW 15,test or debug cell,Base game,Starfield.esm,0x05EAF2
+SEAF05,SE Location,test or debug cell,Base game,Starfield.esm,0x22035C
+SEFAB05PersonalAStroudNarcissus01TemplateCreatedExterior,SEFAB 05 Personal A Stroud Narcissus 01 Template Created,test or debug cell,Base game,Starfield.esm,0x1F1390
+SEFAB05PersonalAStroudNarcissus01TemplateCreatedInterior,SEFAB 05 Personal A Stroud Narcissus 01 Template Created,test or debug cell,Base game,Starfield.esm,0x1F1391
+SettleECSConstantInt01COPY0000,ECS Constant,test or debug cell,Shattered Space,ShatteredSpace.esm,0x013413
+SettleECSConstantShipCreatedExteriorCOPY0000,ECS Constant Ship Created Exterior COPY,test or debug cell,Shattered Space,ShatteredSpace.esm,0x013414
+SettleECSConstantShipCreatedInteriorCOPY0000,ECS Constant Ship Created Interior COPY,test or debug cell,Shattered Space,ShatteredSpace.esm,0x013415
+SettleEleosTempQuestInterior,Eleos Temp Quest,test or debug cell,Base game,Starfield.esm,0x16D4D0
+SettleParadisoMissionHoldingCell,Paradiso,test or debug cell,Base game,Starfield.esm,0x263192
+SettleRedMileInteriorOLD,Red Mile Interior,test or debug cell,Base game,Starfield.esm,0x2CE267
+SFBGS001AliasCell,Test Interior Location,test or debug cell,Shattered Space,ShatteredSpace.esm,0x0C6406
+SFBGS001CityDazraMissionHoldingCell,Dazra,test or debug cell,Shattered Space,ShatteredSpace.esm,0x0E82ED
+SFBGS001CTESTJamesG,CTEST James G,test or debug cell,Shattered Space,ShatteredSpace.esm,0x0A6F41
+SFBGS001CTESTKris,Halls of Authority,test or debug cell,Shattered Space,ShatteredSpace.esm,0x004225
+SFBGS001DazraCityPerfCuts,Dazra City Perf Cuts,test or debug cell,Shattered Space,ShatteredSpace.esm,0x08FFE5
+SFBGS001DazraHallsOfHealingInt01,Halls of Healing,test or debug cell,Shattered Space,ShatteredSpace.esm,0x0977B0
+SFBGS001OE02Int,,test or debug cell,Shattered Space,ShatteredSpace.esm,0x0F5669
+SFBGS001OE04Int,,test or debug cell,Shattered Space,ShatteredSpace.esm,0x111561
+SFBGS001TestCellLouisL01,Test Cell Louis L,test or debug cell,Shattered Space,ShatteredSpace.esm,0x11D8A3
+SFBGS001TestCellLouisL02Int,Test Cell Louis L,test or debug cell,Shattered Space,ShatteredSpace.esm,0x125CAF
+SFBGS001WarehouseVortex,Warehouse Vortex,test or debug cell,Shattered Space,ShatteredSpace.esm,0x0378CD
+SFBGS003WantedBoardRendersCell01,Wanted Board Renders,test or debug cell,Trackers Alliance,SFBGS003.esm,0x006BC9
+SFBGS00DTestAlexey,Test Alexey,test or debug cell,Free Lanes,SFBGS00D.esm,0x0351F3
+SFBGS00DTestGBeaudoin,Test G Beaudoin,test or debug cell,Free Lanes,SFBGS00D.esm,0x0764E2
+SFBGS050PickettTEST,Pickett TEST,test or debug cell,Terran Armada,SFBGS050.esm,0x001588
+SFBGS050TestLevelArt01,Warehouse Level Art 01,test or debug cell,Terran Armada,SFBGS050.esm,0x00DC2E
+SFBGS050TestLevelArtShips01,Level Art Modular Ship Interiors,test or debug cell,Terran Armada,SFBGS050.esm,0x0104D1
+SFBGSDLC001TESTPickett,SFBGSDLC 001 TEST Pickett,test or debug cell,Shattered Space,ShatteredSpace.esm,0x01E1DD
+SFFLBERS03CargoCGenericRenegade03TemplateCreatedExterior,BERS 03 Cargo C Generic Renegade 03 Template Created,test or debug cell,Free Lanes,SFBGS00D.esm,0x080D37
+SFFLBERS03CargoCGenericRenegade03TemplateCreatedInterior,BERS 03 Cargo C Generic Renegade 03 Template Created,test or debug cell,Free Lanes,SFBGS00D.esm,0x080D35
+SFFLDR027Interior,Asteroid Prison Mine,test or debug cell,Free Lanes,SFBGS00D.esm,0x04B50C
+SFFLMS03HoldingCell,MS 03 Holding,test or debug cell,Free Lanes,SFBGS00D.esm,0x0357F6
+SFFLMS03HomeTest,MS 03 Home Test,test or debug cell,Terran Armada,SFBGS050.esm,0x025E1C
+SFFLPOIYGTESTWorld,POIYGTEST,test or debug cell,Free Lanes,SFBGS00D.esm,0x05CCD1
+SFFLQDTempInteriorMattD,Anchorpoint,test or debug cell,Free Lanes,SFBGS00D.esm,0x025920
+SFFLR01HoldingCell,SFFL_R01 Holding Cell,test or debug cell,Free Lanes,SFBGS00D.esm,0x029C2A
+SFFLTestAlbert,Test Albert,test or debug cell,Free Lanes,SFBGS00D.esm,0x07487C
+SFFLTestKris,Test Kris,test or debug cell,Free Lanes,SFBGS00D.esm,0x072CC6
+SFTA01CaveTemp,Cave Temp,test or debug cell,Trackers Alliance,sfta01.esm,0x003A62
+SFTA01CephasHoldingCell,Cephas Holding,test or debug cell,Trackers Alliance,sfta01.esm,0x003A53
+SFTA01Ranch,Ranch,test or debug cell,Trackers Alliance,sfta01.esm,0x003A3B
+SFTA01SniperCampTemp,Snipers Camp,test or debug cell,Trackers Alliance,sfta01.esm,0x003A6D
+SFTA02AliasCell,Alias,test or debug cell,Trackers Alliance,sfta02.esm,0x000953
+SFTA03Test,[The Mantis Isn't Real...],test or debug cell,Trackers Alliance,sfta03.esm,0x0021BC
+SFTA04TestCell01,Test,test or debug cell,Trackers Alliance,sfta04.esm,0x00054F
+SFTA04TestCell02,Test 2,test or debug cell,Trackers Alliance,sfta04.esm,0x000550
+SFTA04TestCell03,Test 3,test or debug cell,Trackers Alliance,sfta04.esm,0x000463
+SFTER007Int,,test or debug cell,Terran Armada,SFBGS050.esm,0x0008D7
+SFTERAssaultPlatform001Interior,Terran Reclaimer,test or debug cell,Terran Armada,SFBGS050.esm,0x000979
+SFTERAssaultShip001Interior,Terran Enforcer,test or debug cell,Terran Armada,SFBGS050.esm,0x01AB91
+SFTERAssaultShip002Interior,Terran Assembler,test or debug cell,Terran Armada,SFBGS050.esm,0x01AB90
+SFTERECRobotAliasCell,EC Robot Alias Cell,test or debug cell,Terran Armada,SFBGS050.esm,0x00F9F6
+SFTERINCHoldingCell,INC Holding,test or debug cell,Terran Armada,SFBGS050.esm,0x06406B
+SFTERINTROTEST,Test SE Location,test or debug cell,Terran Armada,SFBGS050.esm,0x005A2F
+SFTERLC001Interior01,Opulence of the Stars,test or debug cell,Terran Armada,SFBGS050.esm,0x01B11C
+SFTERMQ03TEST,Terran Test Cell,test or debug cell,Terran Armada,SFBGS050.esm,0x0345A7
+SFTERMS01BUCKEVendorCell,MS 01 BUCKE Vendor,test or debug cell,Terran Armada,SFBGS050.esm,0x0ACE40
+SFTERMS01TempCell,MS 01 Temp,test or debug cell,Terran Armada,SFBGS050.esm,0x0396D5
+SFTERTestAlexey,Asteroid Mine,test or debug cell,Terran Armada,SFBGS050.esm,0x031D80
+SFTERTestBM,Test Location,test or debug cell,Terran Armada,SFBGS050.esm,0x028090
+SFTERTestIncursions,Test Incursions,test or debug cell,Terran Armada,SFBGS050.esm,0x00E069
+SFTERTestJustin,Test Justin,test or debug cell,Terran Armada,SFBGS050.esm,0x0166C5
+SFTERZ01,Connor's Apartment,test or debug cell,Terran Armada,SFBGS050.esm,0x03827A
+SFTERZ01TestCell,Z 01 Test,test or debug cell,Terran Armada,SFBGS050.esm,0x005AD1
+ShipVendorContainerCell,Ship Vendor Container,test or debug cell,Base game,Starfield.esm,0x2578DE
+SimonTestCell01,TestCellTemplate,test or debug cell,Base game,Starfield.esm,0x0D608B
+SpaceshipEditorCell,Spaceship Editor,test or debug cell,Base game,Starfield.esm,0x2C5455
+sscTest,c Test,test or debug cell,Base game,Starfield.esm,0x228819
+SYTestPilotShip01DUPLICATE000CreatedExterior,SY Test Pilot Ship 01 DUPLICATE 000 Created,test or debug cell,Base game,Starfield.esm,0x0ECEC4
+SYTestPilotShip01DUPLICATE000CreatedInterior,SY Test Pilot Ship 01 DUPLICATE 000 Created,test or debug cell,Base game,Starfield.esm,0x0ECEC6
+SZTestCell,SZ Test,test or debug cell,Terran Armada,SFBGS050.esm,0x01925E
+SZTestCell01,SZ Test,test or debug cell,Free Lanes,SFBGS00D.esm,0x089FB3
+TempAKAggies,Temp AK Aggies,test or debug cell,Base game,Starfield.esm,0x27032E
+TempAkilaCityGalbankIntFC01,Akila City GalBank,test or debug cell,Base game,Starfield.esm,0x2959A0
+TempFC03HopeTech,Temp FC 03 Hope Tech,test or debug cell,Base game,Starfield.esm,0x2662DE
+TempFC06CatalinaRoom,The Clinic,test or debug cell,Base game,Starfield.esm,0x1D7F37
+TempFCWaggonerFarm,Temp FC Waggoner Farm,test or debug cell,Base game,Starfield.esm,0x2CC103
+TEMPSFTA06,TEMPSFTA 6,test or debug cell,Trackers Alliance,sfta06.esm,0x001832
+TerranShipWarehouse,Terran Ship Warehouse,test or debug cell,Terran Armada,SFBGS050.esm,0x00B707
+TestFormationBugCell,Test Formation Bug,test or debug cell,Base game,Starfield.esm,0x008765
+TestRafaelInt,Test Rafael,test or debug cell,Base game,Starfield.esm,0x071D5B
+TestRafNA02,Test Raf NA 2,test or debug cell,Base game,Starfield.esm,0x0151E6
+TestVaruunAssetsExt,,test or debug cell,Shattered Space,ShatteredSpace.esm,0x0AC214
+UCHoldingCell,Ryujin Industries Holding Cell - DO NOT DELETE,test or debug cell,Base game,Starfield.esm,0x278A95
+VecteraMine01LayeredMaterialsTest,Vectera Mine,test or debug cell,Base game,Starfield.esm,0x24D317
+VincentTestCell,Vincent Test,test or debug cell,Base game,Starfield.esm,0x08F042
+WarehouseChromaKeyInt01,Warehouse Chroma Key,test or debug cell,Base game,Starfield.esm,0x318F12
+WarehouseChromaKeyInt02,Warehouse Chroma Key 2,test or debug cell,Base game,Starfield.esm,0x318F11
+WarehouseFaceGym,Warehouse Face Gym,test or debug cell,Base game,Starfield.esm,0x02EE22
+WarehouseGunRange,Warehouse Gun Range,test or debug cell,Base game,Starfield.esm,0x00254D
+WarehouseInteractiveObjects,Warehouse Interactive Objects,test or debug cell,Base game,Starfield.esm,0x257DB4
+WarehouseTraps,Warehouse Traps,test or debug cell,Base game,Starfield.esm,0x235B73
+WarehouseVaruunKitMultiStoryExample,Warehouse Varuun Kit Multi Story Example,test or debug cell,Shattered Space,ShatteredSpace.esm,0x080D85
+WaterTestDUPLICATE000,Dazra Outskirts,test or debug cell,Shattered Space,ShatteredSpace.esm,0x07B968
+WWJPCTEST,WWJPCTEST,test or debug cell,Free Lanes,SFBGS00D.esm,0x0725D2
+xTestScowSuitsDanny,x Test Scow Suits Danny,test or debug cell,Base game,Starfield.esm,0x038E17
+zzzOLDSFTERLC03UnifierShipExterior,zzz OLDSFTERLC 03 Unifier Ship,test or debug cell,Terran Armada,SFBGS050.esm,0x005B50
