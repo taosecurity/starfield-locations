@@ -34,7 +34,7 @@ Each row is one place. The rows are sorted without regard to case by star system
 | `interior` | True when the place is an interior cell. |
 | `group` | Where the place comes from: the base game or the name of an add-on. |
 | `plugin` | The plugin file that defines the cell. |
-| `local_id` | The cell's FormID inside its plugin, as six hex digits without the load order prefix. For example, 0x276AB5 is 0x00276AB5 in Starfield.esm. |
+| `local_id` | The cell's FormID inside its plugin, as a hex string (0x followed by six hex digits) without the load order prefix. For example, 0x276AB5 is 0x00276AB5 in Starfield.esm. |
 | `also_changed_by` | Other plugins that change the same cell. |
 | `near` | Other places the page lists as near this one. |
 | `more_cells` | Editor IDs of further cells that belong to the same place and are folded into this row. |
@@ -50,7 +50,7 @@ The rows are sorted by reason, then Editor ID. These cells are developer leftove
 | `reason` | Why the page does not list the cell as a place, such as test or debug cell, POI template, ship template, cut content or no name. |
 | `group` | Where the cell comes from: the base game or the name of an add-on. |
 | `plugin` | The plugin file that defines the cell. |
-| `local_id` | The cell's FormID inside its plugin, as six hex digits without the load order prefix. For example, 0x276AB5 is 0x00276AB5 in Starfield.esm. |
+| `local_id` | The cell's FormID inside its plugin, as a hex string (0x followed by six hex digits) without the load order prefix. For example, 0x276AB5 is 0x00276AB5 in Starfield.esm. |
 
 ## Notes
 
