@@ -11,11 +11,15 @@ The data was read from Starfield game version 1.16.244.0.
 - `locations.json` and `locations.csv` hold every place the page lists (1,118 rows).
 - `other-cells.json` and `other-cells.csv` hold the other cells the page folds away (632 rows).
 
-The JSON files are one object with the keys `game_version`, `generated` (the date the files were made), `source` (the page address), `fields` (a one-sentence description of every field) and `rows` (the list of records). The CSV files hold the same rows in UTF-8 with a header row. Where a field is a list, the CSV joins its values with a semicolon and a space (`; `).
+Each JSON file is one object with the keys `game_version`, `generated` (the date the files were made), `source` (the page address), `fields` (a one-sentence description of every field) and `rows` (the list of records). Each CSV file holds the same rows in UTF-8 with a header row.
+
+Where a field is a list, the JSON file holds a real list. The CSV file joins the values with a semicolon and a space (`; `), and splitting the cell on that text recovers the list.
+
+Yes-or-no fields appear as `true` or `false` in the JSON files and as the text `true` or `false` in the CSV files. A value that does not apply appears as an empty string (or an empty list) in the JSON files and as an empty cell in the CSV files.
 
 ## Every place the page lists
 
-Each row is one place. The rows are sorted by star system, then planet, then name. In the JSON file, the list fields (`part_of`, `also_changed_by`, `near` and `more_cells`) are lists. In the CSV file their values are joined with a semicolon and a space.
+Each row is one place. The rows are sorted without regard to case by star system, then planet, then name, then Editor ID. Places with an empty system or planet come first at their level.
 
 | Field | Meaning |
 | --- | --- |
@@ -30,14 +34,14 @@ Each row is one place. The rows are sorted by star system, then planet, then nam
 | `interior` | True when the place is an interior cell. |
 | `group` | Where the place comes from: the base game or the name of an add-on. |
 | `plugin` | The plugin file that defines the cell. |
-| `local_id` | The cell's FormID inside its plugin, as a hex string without the load order prefix. |
+| `local_id` | The cell's FormID inside its plugin, as six hex digits without the load order prefix. For example, 0x276AB5 is 0x00276AB5 in Starfield.esm. |
 | `also_changed_by` | Other plugins that change the same cell. |
 | `near` | Other places the page lists as near this one. |
 | `more_cells` | Editor IDs of further cells that belong to the same place and are folded into this row. |
 
 ## The other cells the page folds away
 
-These cells are developer leftovers, templates and similar cells. The page keeps them in a closed table so that searches can still find them. Cells that only hold pack-in storage are counted on the page but not listed, so they are not in this file.
+The rows are sorted by reason, then Editor ID. These cells are developer leftovers, templates and similar cells. The page keeps them in a closed table so that searches can still find them. Cells that only hold pack-in storage are counted on the page but not listed, so they are not in this file.
 
 | Field | Meaning |
 | --- | --- |
@@ -46,14 +50,14 @@ These cells are developer leftovers, templates and similar cells. The page keeps
 | `reason` | Why the page does not list the cell as a place, such as test or debug cell, POI template, ship template, cut content or no name. |
 | `group` | Where the cell comes from: the base game or the name of an add-on. |
 | `plugin` | The plugin file that defines the cell. |
-| `local_id` | The cell's FormID inside its plugin, as a hex string without the load order prefix. |
+| `local_id` | The cell's FormID inside its plugin, as six hex digits without the load order prefix. For example, 0x276AB5 is 0x00276AB5 in Starfield.esm. |
 
 ## Notes
 
-The `local_id` is the cell's FormID inside its own plugin. For Starfield.esm it is also the full FormID, with the prefix `0x00` in front.
+The `local_id` never includes a load order prefix. For Starfield.esm, the full FormID is `0x00` followed by the six digits of `local_id`.
 
 Only names, Editor IDs and FormIDs are included. No game code or game files are in this folder.
 
 ## License
 
-These files are released under the MIT License, the same license as the rest of this repository (see the LICENSE file in the repository root).
+The data is released under the MIT License. The full text is in the LICENSE file at https://github.com/taosecurity/starfield-locations/blob/main/LICENSE.

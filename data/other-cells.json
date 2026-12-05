@@ -8,7 +8,7 @@
  "reason": "Why the page does not list the cell as a place, such as test or debug cell, POI template, ship template, cut content or no name.",
  "group": "Where the cell comes from: the base game or the name of an add-on.",
  "plugin": "The plugin file that defines the cell.",
- "local_id": "The cell's FormID inside its plugin, as a hex string without the load order prefix."
+ "local_id": "The cell's FormID inside its plugin, as six hex digits without the load order prefix. For example, 0x276AB5 is 0x00276AB5 in Starfield.esm."
 },
 "rows": [
 {"editor_id":"AmbushSpot","name":"Ambush Spot","reason":"POI template","group":"Shattered Space","plugin":"ShatteredSpace.esm","local_id":"0x041005"},

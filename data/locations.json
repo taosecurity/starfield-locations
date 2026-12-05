@@ -14,7 +14,7 @@
  "interior": "True when the place is an interior cell.",
  "group": "Where the place comes from: the base game or the name of an add-on.",
  "plugin": "The plugin file that defines the cell.",
- "local_id": "The cell's FormID inside its plugin, as a hex string without the load order prefix.",
+ "local_id": "The cell's FormID inside its plugin, as six hex digits without the load order prefix. For example, 0x276AB5 is 0x00276AB5 in Starfield.esm.",
  "also_changed_by": "Other plugins that change the same cell.",
  "near": "Other places the page lists as near this one.",
  "more_cells": "Editor IDs of further cells that belong to the same place and are folded into this row."
