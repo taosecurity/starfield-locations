@@ -1,5 +1,5 @@
 // Locations: search, add-on filters, copy buttons and the folds. The rows are in the page itself (tr[data-hay]).
-// The menu highlight and Hide menu are the house scripts the kit adds.
+// The menu highlight and Hide menu are in the shared spy.js and menu-toggle.js.
 (function () {
   var q = document.getElementById('q');
   var boxes = [].slice.call(document.querySelectorAll('.chips input'));
