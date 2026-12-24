@@ -83,11 +83,11 @@
   <li><a class="sec edge h15" href="#s-no-fixed-planet"><b class="lbl">No fixed planet</b> <span>572</span></a></li>
   <li class="gap"><a class="sec edge h0" href="#other"><b class="lbl">Other cells</b> <span></span></a></li>
   <li><a class="sec edge h150" href="#files">Files covered</a></li>
-  <li><a class="sec edge h100" href="#about">About this list</a></li>
+  <li><a class="sec edge h100" href="#about">About this page</a></li>
 </ul></nav>
 <main>
 <header id="top">
-  <p class="eyebrow">Starfield 1.16.244.0 &middot; base game, Free Lanes and 4 add-ons &middot; 1,118 places &middot; built 2026-12-21</p>
+  <p class="eyebrow">Starfield 1.16.244 &middot; 1,118 places &middot; base game, Free Lanes and 4 add-ons &middot; page built 2026-12-24</p>
   <div class="titlebar"><h1>Starfield Locations</h1></div>
   <p class="lede">This page lists every place in the official game files you can jump to with the console's <code>coc</code> command, with a readable name,
   the larger place it belongs to, and its planet and star system. Covers the base game (with the Free Lanes update), Shattered Space,
@@ -104,7 +104,7 @@
     <li>Need help with Richard's mods? Visit <a href="https://taosecurity.github.io/starfield-help-richard-help-you/" target="_blank" rel="noopener">Help Richard Help You</a>. Read Richard's <a href="https://taosecurity.github.io/starfield-pmt-guide/" target="_blank" rel="noopener">Public Modding Tools guide</a>.</li>
   </ul>
 </section>
-<section id="whats-new" class="cat news h25"><h2>What&#x27;s new</h2><ul><li><strong>2026-12-21.</strong> The menu now starts with a link to the <a href="https://taosecurity.github.io/" target="_blank" rel="noopener">Richard Presents Development Hub</a>, which lists Richard&#x27;s other Starfield sites and tools.</li><li><strong>2026-12-05.</strong> You can now download the places as JSON or CSV files for scripts and AI tools. The links are near the top of the page.</li><li><strong>2026-12-03.</strong> The page now has a Richard is modding panel that links to Richard&#x27;s mods at Creations and Nexus Mods, and to Help Richard Help You.</li></ul><details class="news-older"><summary>Earlier changes (4)</summary><ul><li><strong>2026-11-29.</strong> The page now has the same look as the other Richard Presents pages: the same menu, What&#x27;s new panel, section panels and footer. The place count now uses commas.</li><li><strong>2026-11-09.</strong> A Clear button next to the search box empties it in one click, and groups with no matches are hidden while you search.</li><li><strong>2026-11-07.</strong> Place names with accented letters and curly apostrophes now show correctly.</li><li><strong>2026-11-07.</strong> Each system&#x27;s places are grouped by planet, then by the larger place they belong to, then by name.</li></ul></details></section>
+<section id="whats-new" class="cat news h25"><h2>What&#x27;s new</h2><ul><li><strong>2026-12-24.</strong> The page now matches the other Richard Presents pages: the line at the top always has the same order, the last panel is About this page, and the footer links to the place to report a mistake. After Back, the add-on boxes no longer disagree with the list. The menu now marks the section you jumped to.</li><li><strong>2026-12-21.</strong> The menu now starts with a link to the <a href="https://taosecurity.github.io/" target="_blank" rel="noopener">Richard Presents Development Hub</a>, which lists Richard&#x27;s other Starfield sites and tools.</li><li><strong>2026-12-05.</strong> You can now download the places as JSON or CSV files for scripts and AI tools. The links are near the top of the page.</li></ul><details class="news-older"><summary>Earlier changes (5)</summary><ul><li><strong>2026-12-03.</strong> The page now has a Richard is modding panel that links to Richard&#x27;s mods at Creations and Nexus Mods, and to Help Richard Help You.</li><li><strong>2026-11-29.</strong> The page now has the same look as the other Richard Presents pages: the same menu, What&#x27;s new panel, section panels and footer. The place count now uses commas.</li><li><strong>2026-11-09.</strong> A Clear button next to the search box empties it in one click, and groups with no matches are hidden while you search.</li><li><strong>2026-11-07.</strong> Place names with accented letters and curly apostrophes now show correctly.</li><li><strong>2026-11-07.</strong> Each system&#x27;s places are grouped by planet, then by the larger place they belong to, then by name.</li></ul></details></section>
 
 <div class="lead"><div class="bar" role="search">
   <div class="row1">
@@ -112,12 +112,12 @@
     <span class="count" id="count"></span>
   </div>
   <div class="chips" aria-label="Show places from">
-    <label><input type="checkbox" value="base" checked> Base game <span>828</span></label>
-    <label><input type="checkbox" value="freelanes" checked> Free Lanes <span>63</span></label>
-    <label><input type="checkbox" value="ss" checked> Shattered Space <span>108</span></label>
-    <label><input type="checkbox" value="ta" checked> Terran Armada <span>50</span></label>
-    <label><input type="checkbox" value="wt" checked> Watchtower <span>47</span></label>
-    <label><input type="checkbox" value="tra" checked> Trackers Alliance <span>22</span></label>
+    <label><input type="checkbox" value="base" checked autocomplete="off"> Base game <span>828</span></label>
+    <label><input type="checkbox" value="freelanes" checked autocomplete="off"> Free Lanes <span>63</span></label>
+    <label><input type="checkbox" value="ss" checked autocomplete="off"> Shattered Space <span>108</span></label>
+    <label><input type="checkbox" value="ta" checked autocomplete="off"> Terran Armada <span>50</span></label>
+    <label><input type="checkbox" value="wt" checked autocomplete="off"> Watchtower <span>47</span></label>
+    <label><input type="checkbox" value="tra" checked autocomplete="off"> Trackers Alliance <span>22</span></label>
   </div>
 </div>
 <p class="lede" id="nomatch" hidden>No places match. Try a shorter word, turn an add-on back on, or clear the search.</p>
@@ -2561,28 +2561,24 @@
       <tr><td><span class="tag g gh45">Trackers Alliance</span></td><td class="src">SFBGS003.esm, sfta01.esm, sfta02.esm, sfta03.esm, sfta04.esm, sfta05.esm, sfta06.esm</td><td class="small">22</td></tr>
     </tbody>
   </table></div>
-</section>
-<section id="about" class="cat h100">
-  <h2>About this list</h2>
-  <ul>
+</section><section class="cat about h100" id="about"><h2>About this page</h2>  <ul>
     <li>This list was read straight from the Steam game files for Starfield 1.16.244.0: the cells, locations, worldspaces and map markers in each plugin, with English names from the game's own string files. A place counts under the file that adds it. An add-on that only changes a base-game cell is noted under "also:".</li>
     <li>Sorting real places from developer leftovers is done by rules (test, debug, template and holding cells, ship templates). A few may be in the wrong list.</li>
     <li>The commands were not run in the game for this list. If one doesn't work, the cell may need a quest stage or may be a template.</li>
     <li>Mods aren't included. A game update can add places, and the list is regenerated after updates.</li>
     <li>The public copy is at <a href="https://taosecurity.github.io/starfield-locations/" target="_blank" rel="noopener">https://taosecurity.github.io/starfield-locations/</a></li>
-  </ul>
-</section></div>
+  </ul><p>The page code is under the MIT license. Starfield and its names, text and data belong to their owners.</p></section></div>
 
 
 <footer>
   <p><a href="https://github.com/taosecurity" target="_blank" rel="noopener">Richard Bejtlich</a> of Richard Presents Starfield Essentials made this page: <a href="https://www.youtube.com/@RichardBejtlich" target="_blank" rel="noopener">youtube.com/@RichardBejtlich</a>.</p>
   <p>This is an unofficial page, not made or endorsed by Bethesda. Starfield is a trademark of ZeniMax Media.</p>
-  <p>The source is at <a href="https://github.com/taosecurity/starfield-locations" target="_blank" rel="noopener">github.com/taosecurity/starfield-locations</a>.</p>
+  <p>The source is at <a href="https://github.com/taosecurity/starfield-locations" target="_blank" rel="noopener">github.com/taosecurity/starfield-locations</a>. Found a mistake? <a href="https://github.com/taosecurity/starfield-locations/issues" target="_blank" rel="noopener">Open an issue on GitHub</a>.</p>
 </footer>
 </main>
 </div>
 <script src="assets/kit.fe2c1f35d0.js"></script>
-<script src="assets/locations.69502904bd.js"></script>
+<script src="assets/locations.649f22502d.js"></script>
 <script src="assets/spy.4c040438c5.js"></script>
 <script src="assets/menu-toggle.649989d7c1.js"></script>
 </body>
