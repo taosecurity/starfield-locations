@@ -1,9 +1,6 @@
 // Locations: search, add-on filters, copy buttons and the folds. The rows are in the page itself (tr[data-hay]).
 // The menu highlight and Hide menu are the house scripts the kit adds.
 (function () {
-  // the menu highlight's line (spy.js, which runs next) must be below the sections' 120px scroll margin, or a menu
-  // click lights the section before the one it jumped to
-  document.querySelector('.toc').setAttribute('data-spy-line', '130');
   var q = document.getElementById('q');
   var boxes = [].slice.call(document.querySelectorAll('.chips input'));
   var rows = [].slice.call(document.querySelectorAll('tr[data-hay]'));
